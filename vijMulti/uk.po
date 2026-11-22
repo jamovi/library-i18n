@@ -4,11 +4,15 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Language: uk\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Oleh Vasylenko "
+"<synapse.ova@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/module-"
+"vijmulti/uk/>\n"
+"PO-Revision-Date: 2026-12-16 04:52+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: R/corresp.b.R
 msgid "\"{var}\" is a reserved name. Please rename this variable."
@@ -20,29 +24,29 @@ msgstr ""
 
 #: R/principal.b.R
 msgid "{rotation} rotation"
-msgstr ""
+msgstr "Обертання {rotation}"
 
 #: R/principal.b.R
 msgid "{rotation} rotation was used."
-msgstr ""
+msgstr "Застосовано обертання {rotation}."
 
 #: R/principal.b.R
 msgid "{rotation} rotation with Kaiser normalization"
-msgstr ""
+msgstr "Обертання {rotation} із нормалізацією Кайзера"
 
 #: R/principal.b.R
 msgid "{rotation} rotation with Kaiser normalization was used."
-msgstr ""
+msgstr "Застосовано обертання {rotation} із нормалізацією Кайзера."
 
 #: R/multcorresp.b.R
 #: corresp/results/eigenvalues.columns.title
 #: multcorresp/results/eigenvalues.columns.title
 msgid "% of Inertia"
-msgstr ""
+msgstr "% інерції"
 
 #: principal/results/summaryTable.columns.title
 msgid "% of Variance"
-msgstr ""
+msgstr "% дисперсії"
 
 #: package.description
 msgid ""
@@ -53,6 +57,12 @@ msgid ""
 "source (and changelog) is available at <a "
 "href=\"https://github.com/vjalby/vijMulti\" target=\"_blank\">Github</a>.</p>"
 msgstr ""
+"<p><strong>Основні класичні методи багатовимірного аналізу даних</strong>:</"
+"p> <ul> <li>Аналіз головних компонент (PCA)</li> <li>Аналіз відповідностей "
+"(CA)</li> <li>Множинний аналіз відповідностей (MCA)</li> </ul> <p>Модуль "
+"доступний на вкладці <strong>Аналіз</strong>.</p> <p>Вихідний код проєкту "
+"(та журнал змін) доступний на <a href=\"https://github.com/vjalby/vijMulti\" "
+"target=\"_blank\">GitHub</a>.</p>"
 
 #: R/corresp.b.R
 msgid ""
@@ -86,6 +96,39 @@ msgid ""
 "<p>Sample files are included at Open > Data Library > vijMulti > Smoking "
 "(observation table) and Smoking (contingency table)</p>"
 msgstr ""
+"<p>Цей модуль виконує <strong>Аналіз відповідностей (CA)</strong> для двох "
+"категоріальних змінних. Обчислення базуються на <a href = \"https://CRAN.R-"
+"project.org/package=ca\" target=\"_blank\">пакеті ca</a> авторів M. "
+"Greenacre, O. Nenadic, M. Friendly.</p>\n"
+"<p>Дані можуть бути подані:</p>\n"
+"<ul>\n"
+"<li>як <strong>Таблиця спостережень</strong> (первинні дані), за потреби "
+"зважені за допомогою вбудованої системи зважування <em>jamovi</em> або "
+"змінної «Частоти»</li>\n"
+"<li>або як <strong>Таблиця спряженості</strong></li>\n"
+"</ul>\n"
+"<p><strong>Номери додаткових рядків або стовпців</strong> можна ввести у "
+"вигляді списку цілих чисел: 1,3,6</p>\n"
+"<p>Доступні п'ять видів нормалізації (масштабування оцінок рядків і стовпців "
+"перед побудовою графіків):</p>\n"
+"<ul>\n"
+"<li><strong>Головна:</strong> оцінки рядків і стовпців подано в головних "
+"координатах, тобто стандартних координатах, масштабованих на сингулярні "
+"значення.</li>\n"
+"<li><strong>Симетрична:</strong> оцінки рядків і стовпців є стандартними "
+"координатами, масштабованими на квадратний корінь із сингулярних значень.</"
+"li>\n"
+"<li><strong>Головна за рядками:</strong> оцінки рядків подано в головних "
+"координатах, а оцінки стовпців — у стандартних координатах.</li>\n"
+"<li><strong>Головна за стовпцями:</strong> оцінки стовпців подано в головних "
+"координатах, а оцінки рядків — у стандартних координатах.</li>\n"
+"<li><strong>Стандартна:</strong> оцінки рядків і стовпців подано в "
+"стандартних координатах (одинична зважена дисперсія за кожним виміром).</li>"
+"\n"
+"</ul>\n"
+"<p>Приклади файлів даних доступні в меню Відкрити > Бібліотека даних > "
+"vijMulti > Smoking (таблиця спостережень) та Smoking (таблиця спряженості)</"
+"p>"
 
 #: R/multcorresp.b.R
 msgid ""
@@ -123,6 +166,40 @@ msgid ""
 "</ul>\n"
 "<p>A sample file is included at Open > Data Library > vijMulti > Cars</p>"
 msgstr ""
+"<p>Цей модуль виконує <strong>Множинний аналіз відповідностей (MCA)</strong> "
+"для кількох категоріальних змінних. Обчислення базуються на <a href = "
+"\"https://CRAN.R-project.org/package=ca\" target=\"_blank\">пакеті ca</a> "
+"авторів M. Greenacre, O. Nenadic, M. Friendly.</p>\n"
+"<p>Доступні обидва класичні методи:</p>\n"
+"<ul>\n"
+"<li><strong>Індикаторна матриця:</strong> CA індикаторної матриці</li>\n"
+"<li><strong>Матриця Берта:</strong> CA матриці Берта. Власні значення є "
+"квадратами власних значень методу індикаторної матриці. </li>\n"
+"</ul>\n"
+"<p>Обидва методи дають однакові <em>стандартні</em> координати та "
+"дискримінації, але різні <em>головні</em> координати.</p>\n"
+"<p>У <strong>методі Берта</strong>, оскільки спостереження не входять до "
+"матриці Берта, їхні стандартні координати беруться з індикаторного методу,\n"
+"а головні координати масштабуються так само, як і координати категорій. "
+"Потім Cos² і QLT обчислюються у просторі Берта.</p>\n"
+"<p>Якщо вибрано, <strong>поправки Бензекрі та Грінейкра</strong> "
+"застосовуються лише до власних значень (таблиця <strong>Зведення</strong>). "
+"Головні координати (та інерція) категорій і спостережень обчислюються за "
+"вихідними власними значеннями матриці Берта.</p>\n"
+"<p>Параметри розділу <strong>Нормалізація</strong> визначають спосіб "
+"масштабування координат (на квадратні корені з власних значень):</p>\n"
+"<ul>\n"
+"<li><strong>Головна:</strong> масштабуються координати як категорій, так і "
+"спостережень.</li>\n"
+"<li><strong>Головна за категоріями:</strong> масштабуються лише координати "
+"категорій.</li>\n"
+"<li><strong>Головна за спостереженнями:</strong> масштабуються лише "
+"координати спостережень.</li>\n"
+"<li><strong>Стандартна:</strong> координати як категорій, так і спостережень "
+"залишаються стандартними.</li>\n"
+"</ul>\n"
+"<p>Приклад файлу даних доступний в меню Відкрити > Бібліотека даних > "
+"vijMulti > Cars</p>"
 
 #: R/principal.b.R
 msgid ""
@@ -153,39 +230,72 @@ msgid ""
 "</ul>\n"
 "<p>A sample file is included at Open > Data Library > vijMulti > Iris</p>"
 msgstr ""
+"<p>Цей модуль виконує <strong>Аналіз головних компонент (PCA)</strong> для "
+"кількох неперервних змінних. Обчислення базуються на функції <tt>"
+"stats::prcomp</tt>.</p>\n"
+"<p>Хоча обернені компоненти не є головними компонентами, вони широко "
+"застосовуються. Доступні лише ортогональні обертання (із пакета GPArotation)"
+".</p>\n"
+"<p>Навантаження (координати змінних) та оцінки (координати спостережень) є "
+"головними (масштабованими на квадратний корінь із власних значень).</p>\n"
+"<p>Біплот побудовано за книгою «Biplots in Practice» (Michael Greenacre, "
+"2010):</p>\n"
+"<ul>\n"
+"<li><strong>Біплот форми:</strong> оцінки є головними, а навантаження — "
+"стандартними.</li>\n"
+"<li><strong>Коваріаційний біплот:</strong> навантаження є головними, а "
+"оцінки — стандартними. </li>\n"
+"</ul>\n"
+"<p><strong>Додаткові параметри</strong>:</p>\n"
+"<ul>\n"
+"<li><strong>Стандартизувати навантаження:</strong> навантаження нормуються "
+"так, щоб суми їхніх квадратів дорівнювали 1 (замість власних значень)</li>\n"
+"<li><strong>Стандартизувати оцінки:</strong> оцінки нормуються так, щоб їхні "
+"дисперсії дорівнювали 1 (замість власних значень)</li>\n"
+"<li><strong>Обертати власні вектори:</strong> обертання (варимакс тощо) "
+"застосовується до власних векторів (стандартних навантажень) замість "
+"головних навантажень (як у Stata).</li>\n"
+"</ul>\n"
+"<p>Приклад файлу даних доступний в меню Відкрити > Бібліотека даних > "
+"vijMulti > Iris</p>"
 
 #: package/datasets/Smoking(contingencytable).description
 msgid ""
 "A demonstration dataset for vijMulti/Correspondence Analysis (contingency "
 "table)."
 msgstr ""
+"Демонстраційний набір даних для vijMulti / Аналізу відповідностей (таблиця "
+"спряженості)."
 
 #: package/datasets/Smoking(observationtable).description
 msgid ""
 "A demonstration dataset for vijMulti/Correspondence Analysis (observation "
 "table with a Counts variable)."
 msgstr ""
+"Демонстраційний набір даних для vijMulti / Аналізу відповідностей (таблиця "
+"спостережень зі змінною «Частоти»)."
 
 #: package/datasets/Cars.description
 msgid "A demonstration dataset for vijMulti/Multiple Correspondence Analysis."
 msgstr ""
+"Демонстраційний набір даних для vijMulti / Множинного аналізу відповідностей."
 
 #: package/datasets/Iris.description
 msgid "A demonstration dataset for vijMulti/Principal Component Analysis."
-msgstr ""
+msgstr "Демонстраційний набір даних для vijMulti / Аналізу головних компонент."
 
 #: multcorresp/options/colorPalette/Accent.title
 #: principal/options/colorPalette/Accent.title
 msgid "Accent"
-msgstr ""
+msgstr "Accent"
 
 #: R/corresp.b.R
 msgid "Active Margin"
-msgstr ""
+msgstr "Активний підсумок"
 
 #: principal/ui[8].label
 msgid "Advanced Options"
-msgstr ""
+msgstr "Додаткові параметри"
 
 #: corresp/options/titleAlign.title
 #: corresp/options/subtitleAlign.title
@@ -197,43 +307,44 @@ msgstr ""
 #: principal/options/subtitleAlign.title
 #: principal/options/captionAlign.title
 msgid "Align"
-msgstr ""
+msgstr "Вирівнювання"
 
 #: principal/options/biplotLines.title
 msgid "Arrow lines"
-msgstr ""
+msgstr "Лінії стрілок"
 
 #: principal/options/varColor.title
 msgid "Arrows"
-msgstr ""
+msgstr "Стрілки"
 
 #: R/corresp.b.R
 msgid "Axis numbers cannot be equal."
-msgstr ""
+msgstr "Номери осей не можуть збігатися."
 
 #: R/corresp.b.R
 msgid "Axis numbers must be less than or equal to the number of dimensions ({nDim})."
 msgstr ""
+"Номери осей мають бути меншими або дорівнювати кількості вимірів ({nDim})."
 
 #: corresp/ui[6].label
 msgid "Axis Titles"
-msgstr ""
+msgstr "Заголовки осей"
 
 #: R/principal.b.R
 msgid "Bartlett's Test of Sphericity"
-msgstr ""
+msgstr "Критерій сферичності Бартлетта"
 
 #: principal/options/rotation/bentlerT.title
 msgid "Bentler T"
-msgstr ""
+msgstr "Бентлера T"
 
 #: R/multcorresp.b.R
 msgid "Benzécri Correction"
-msgstr ""
+msgstr "Поправка Бензекрі"
 
 #: multcorresp/options/BenzecriAdj.title
 msgid "Benzécri correction"
-msgstr ""
+msgstr "Поправка Бензекрі"
 
 #: R/multcorresp.b.R
 #: corresp/options/showBiPlot.title
@@ -253,11 +364,11 @@ msgstr ""
 #: principal/ui[3][2][0].label
 #: principal/results/biPlot.title
 msgid "Biplot"
-msgstr ""
+msgstr "Біплот"
 
 #: principal/options/biplotType.title
 msgid "Biplot Type"
-msgstr ""
+msgstr "Тип біплота"
 
 #: corresp/options/supColor/black.title
 #: multcorresp/options/obsColor/black.title
@@ -265,7 +376,7 @@ msgstr ""
 #: principal/options/labelColor/black.title
 #: principal/options/obsColor/black.title
 msgid "Black"
-msgstr ""
+msgstr "Чорний"
 
 #: corresp/options/plotTheme/ggBw.title
 #: multcorresp/options/plotTheme/ggBw.title
@@ -279,22 +390,22 @@ msgstr ""
 #: principal/options/varColor/#377EB8.title
 #: principal/options/obsColor/#377EB8.title
 msgid "Blue"
-msgstr ""
+msgstr "Синій"
 
 #: multcorresp/options/colorPalette/BuGn.title
 #: principal/options/colorPalette/BuGn.title
 msgid "Blue to Green"
-msgstr ""
+msgstr "Від синього до зеленого"
 
 #: multcorresp/options/colorPalette/BuPu.title
 #: principal/options/colorPalette/BuPu.title
 msgid "Blue to Purple"
-msgstr ""
+msgstr "Від синього до фіолетового"
 
 #: multcorresp/options/colorPalette/Blues.title
 #: principal/options/colorPalette/Blues.title
 msgid "Blues"
-msgstr ""
+msgstr "Відтінки синього"
 
 #: corresp/options/titleFontFace/bold.title
 #: corresp/options/subtitleFontFace/bold.title
@@ -306,7 +417,7 @@ msgstr ""
 #: principal/options/subtitleFontFace/bold.title
 #: principal/options/captionFontFace/bold.title
 msgid "Bold"
-msgstr ""
+msgstr "Напівжирний"
 
 #: corresp/options/titleFontFace/bold.italic.title
 #: corresp/options/subtitleFontFace/bold.italic.title
@@ -318,11 +429,11 @@ msgstr ""
 #: principal/options/subtitleFontFace/bold.italic.title
 #: principal/options/captionFontFace/bold.italic.title
 msgid "Bold Italic"
-msgstr ""
+msgstr "Напівжирний курсив"
 
 #: multcorresp/options/boldCat.title
 msgid "Boldface categories"
-msgstr ""
+msgstr "Виділяти категорії напівжирним"
 
 #: corresp/options/yAxisPosition/0.title
 #: multcorresp/options/legendPosition/bottom.title
@@ -330,27 +441,27 @@ msgstr ""
 #: principal/options/legendPosition/bottom.title
 #: principal/options/yAxisPosition/0.title
 msgid "Bottom"
-msgstr ""
+msgstr "Знизу"
 
 #: principal/options/varColor/#A65628.title
 #: principal/options/obsColor/#A65628.title
 msgid "Brown"
-msgstr ""
+msgstr "Коричневий"
 
 #: multcorresp/options/colorPalette/BrBG.title
 #: principal/options/colorPalette/BrBG.title
 msgid "Brown and Green"
-msgstr ""
+msgstr "Коричневий і зелений"
 
 #: R/multcorresp.b.R
 #: multcorresp/options/method/Burt.title
 #: multcorresp/ui[3][0][0]/method_burt.label
 msgid "Burt matrix"
-msgstr ""
+msgstr "Матриця Берта"
 
 #: R/multcorresp.b.R
 msgid "Burt matrix method"
-msgstr ""
+msgstr "Метод матриці Берта"
 
 #: R/corresp.b.R
 msgid "CA requires at least two dimensions with non-zero inertia."
@@ -360,59 +471,59 @@ msgstr ""
 #: multcorresp/ui[8][2][1][0].label
 #: principal/ui[6][2][1][0].label
 msgid "Caption Style"
-msgstr ""
+msgstr "Стиль підпису"
 
 #: corresp/ui[7][2][0][0].label
 #: multcorresp/ui[8][2][0][0].label
 #: principal/ui[6][2][0][0].label
 msgid "Caption Text"
-msgstr ""
+msgstr "Текст підпису"
 
 #: multcorresp/options/colorPalette/custom::carbon_dark.title
 #: principal/options/colorPalette/custom::carbon_dark.title
 msgid "Carbon:Dark"
-msgstr ""
+msgstr "Carbon:Dark"
 
 #: multcorresp/options/colorPalette/custom::carbon_light.title
 #: principal/options/colorPalette/custom::carbon_light.title
 msgid "Carbon:Light"
-msgstr ""
+msgstr "Carbon:Light"
 
 #: package/datasets/Cars.name
 msgid "Cars"
-msgstr ""
+msgstr "Cars"
 
 #: multcorresp/options/showCategories.title
 #: multcorresp/options/showCategoryPlot.title
 msgid "Categories"
-msgstr ""
+msgstr "Категорії"
 
 #: R/multcorresp.b.R
 #: multcorresp/results/categoryplot.title
 msgid "Category Plot"
-msgstr ""
+msgstr "Графік категорій"
 
 #: multcorresp/options/catTitleText.title
 #: multcorresp/options/catSubtitleText.title
 #: multcorresp/options/catCaptionText.title
 msgid "Category plot"
-msgstr ""
+msgstr "Графік категорій"
 
 #: multcorresp/ui[6][0][1][0].label
 msgid "Category Plot Options"
-msgstr ""
+msgstr "Параметри графіка категорій"
 
 #: multcorresp/options/normalization/catprincipal.title
 msgid "Category principal"
-msgstr ""
+msgstr "Головна за категоріями"
 
 #: R/multcorresp.b.R
 msgid "Category principal coordinates"
-msgstr ""
+msgstr "Головні координати категорій"
 
 #: multcorresp/results/categories.title
 msgid "Category Summary"
-msgstr ""
+msgstr "Зведення за категоріями"
 
 #: corresp/options/titleAlign/0.5.title
 #: corresp/options/subtitleAlign/0.5.title
@@ -430,50 +541,50 @@ msgstr ""
 #: principal/options/xAxisPosition/0.5.title
 #: principal/options/yAxisPosition/0.5.title
 msgid "Center"
-msgstr ""
+msgstr "По центру"
 
 #: corresp/ui[5][0][1][0].label
 msgid "Colors"
-msgstr ""
+msgstr "Кольори"
 
 #: corresp/options/colColor.title
 msgid "Column"
-msgstr ""
+msgstr "Стовпець"
 
 #: corresp/options/showColPlot.title
 #: corresp/options/columnTitleText.title
 #: corresp/options/columnSubtitleText.title
 #: corresp/options/columnCaptionText.title
 msgid "Column plot"
-msgstr ""
+msgstr "Графік стовпців"
 
 #: corresp/results/colplot.title
 msgid "Column Plot"
-msgstr ""
+msgstr "Графік стовпців"
 
 #: R/corresp.b.R
 msgid "Column Points for {cols}"
-msgstr ""
+msgstr "Точки стовпців для {cols}"
 
 #: corresp/options/normalization/colprincipal.title
 msgid "Column principal"
-msgstr ""
+msgstr "Головна за стовпцями"
 
 #: R/corresp.b.R
 msgid "Column principal normalization"
-msgstr ""
+msgstr "Головна нормалізація за стовпцями"
 
 #: corresp/results/colProfiles.title
 msgid "Column Profiles"
-msgstr ""
+msgstr "Профілі стовпців"
 
 #: corresp/results/colSummary.title
 msgid "Column Summary"
-msgstr ""
+msgstr "Зведення за стовпцями"
 
 #: corresp/options/columnTitle.title
 msgid "Column title"
-msgstr ""
+msgstr "Заголовок стовпців"
 
 #: corresp/options/cols.title
 #: corresp/options/columns.title
@@ -481,43 +592,43 @@ msgstr ""
 #: corresp/ui/mode/obsTable[0][0][1].label
 #: corresp/ui/mode/contTable[0][0][0].label
 msgid "Columns"
-msgstr ""
+msgstr "Стовпці"
 
 #: R/principal.b.R
 #: principal/results/summaryTable.columns.title
 msgid "Component"
-msgstr ""
+msgstr "Компонента"
 
 #: R/principal.b.R
 msgid "Component {n} ({perc} %)"
-msgstr ""
+msgstr "Компонента {n} ({perc} %)"
 
 #: R/principal.b.R
 msgid "Component Plot"
-msgstr ""
+msgstr "Графік компонент"
 
 #: multcorresp/options/connectOrdinalCat.title
 msgid "Connected ordinal categories"
-msgstr ""
+msgstr "З'єднані порядкові категорії"
 
 #: corresp/options/mode/contTable.title
 #: corresp/results/contingency.title
 msgid "Contingency Table"
-msgstr ""
+msgstr "Таблиця спряженості"
 
 #: corresp/options/showContingency.title
 msgid "Contingency table"
-msgstr ""
+msgstr "Таблиця спряженості"
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 msgid "Contributions"
-msgstr ""
+msgstr "Внески"
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 msgid "Coordinates"
-msgstr ""
+msgstr "Координати"
 
 #: package/analyses/corresp.title
 #: package/analyses/corresp.menuTitle
@@ -525,21 +636,21 @@ msgstr ""
 #: corresp/ui.title
 #: corresp/results.title
 msgid "Correspondence Analysis"
-msgstr ""
+msgstr "Аналіз відповідностей"
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 msgid "Cos²"
-msgstr ""
+msgstr "Cos²"
 
 #: corresp/options/counts.title
 #: corresp/ui/mode/obsTable[0][0][2].label
 msgid "Counts (optional)"
-msgstr ""
+msgstr "Частоти (необов'язково)"
 
 #: R/corresp.b.R
 msgid "Counts are not integers. The χ² test may not be valid."
-msgstr ""
+msgstr "Частоти не є цілими числами. Критерій χ² може бути некоректним."
 
 #: R/corresp.b.R
 msgid "Counts may not all be zero."
@@ -547,11 +658,11 @@ msgstr ""
 
 #: R/corresp.b.R
 msgid "Counts may not be infinite."
-msgstr ""
+msgstr "Частоти не можуть бути нескінченними."
 
 #: R/corresp.b.R
 msgid "Counts may not be negative."
-msgstr ""
+msgstr "Частоти не можуть бути від'ємними."
 
 #: R/corresp.b.R
 msgid "Counts may not contain missing values."
@@ -559,18 +670,18 @@ msgstr ""
 
 #: principal/options/biplotType/covPlot.title
 msgid "Covariance"
-msgstr ""
+msgstr "Коваріаційний"
 
 #: R/principal.b.R
 msgid "Covariance Biplot"
-msgstr ""
+msgstr "Коваріаційний біплот"
 
 #: R/multcorresp.b.R
 #: corresp/results/eigenvalues.columns.title
 #: multcorresp/results/eigenvalues.columns.title
 #: principal/results/summaryTable.columns.title
 msgid "Cumulative %"
-msgstr ""
+msgstr "Кумулятивний %"
 
 #: corresp/options/plotTheme/ggDark.title
 #: multcorresp/options/plotTheme/ggDark.title
@@ -581,11 +692,11 @@ msgstr ""
 #: multcorresp/options/colorPalette/Dark2.title
 #: principal/options/colorPalette/Dark2.title
 msgid "Dark 2"
-msgstr ""
+msgstr "Dark 2"
 
 #: multcorresp/options/obsColor/darkgray.title
 msgid "Dark Gray"
-msgstr ""
+msgstr "Темно-сірий"
 
 #: R/utils.R
 #: corresp/options/columnTitleText.default
@@ -611,7 +722,7 @@ msgstr ""
 #: principal/options/varCaptionText.default
 #: principal/options/obsCaptionText.default
 msgid "default"
-msgstr ""
+msgstr "за замовчуванням"
 
 #: corresp/options/plotTheme/default.title
 #: corresp/options/fontFamily/default.title
@@ -625,75 +736,75 @@ msgstr ""
 #: corresp/results/chisq.columns.title
 #: principal/results/kmoTable.columns.title
 msgid "df"
-msgstr ""
+msgstr "ст. св."
 
 #: multcorresp/options/colorPalette/dichromat::Categorical.12.title
 #: principal/options/colorPalette/dichromat::Categorical.12.title
 msgid "Dichromat:Categorical"
-msgstr ""
+msgstr "Dichromat:Categorical"
 
 #: R/principal.b.R
 msgid "Dim"
-msgstr ""
+msgstr "Вим."
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "Dim {n}"
-msgstr ""
+msgstr "Вим. {n}"
 
 #: corresp/results/eigenvalues.columns.title
 #: multcorresp/results/eigenvalues.columns.title
 msgid "Dimension"
-msgstr ""
+msgstr "Вимір"
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 msgid "Dimension {n} ({perc} %)"
-msgstr ""
+msgstr "Вимір {n} ({perc} %)"
 
 #: R/multcorresp.b.R
 msgid "Discrimination"
-msgstr ""
+msgstr "Дискримінація"
 
 #: R/multcorresp.b.R
 #: multcorresp/results/discrimplot.title
 msgid "Discrimination Plot"
-msgstr ""
+msgstr "Графік дискримінації"
 
 #: multcorresp/options/discrimTitleText.title
 #: multcorresp/options/discrimSubtitleText.title
 #: multcorresp/options/discrimCaptionText.title
 msgid "Discrimination plot"
-msgstr ""
+msgstr "Графік дискримінації"
 
 #: principal/results/summaryTable.columns.title
 msgid "Eigenvalue"
-msgstr ""
+msgstr "Власне значення"
 
 #: R/principal.b.R
 msgid "Eigenvalues"
-msgstr ""
+msgstr "Власні значення"
 
 #: principal/ui[4][0][0][1].label
 msgid "Element Sizes"
-msgstr ""
+msgstr "Розміри елементів"
 
 #: principal/options/rotation/equamax.title
 msgid "Equamax"
-msgstr ""
+msgstr "Еквімакс"
 
 #: R/principal.b.R
 msgid "Extraction"
-msgstr ""
+msgstr "Виділення"
 
 #: principal/results/summaryTable.columns.superTitle
 msgid "Extraction Sums of Squared Loadings"
-msgstr ""
+msgstr "Суми квадратів навантажень після виділення"
 
 #: multcorresp/results/categories.columns.title
 msgid "Factor"
-msgstr ""
+msgstr "Фактор"
 
 #: corresp/options/titleFontFace.title
 #: corresp/options/subtitleFontFace.title
@@ -705,7 +816,7 @@ msgstr ""
 #: principal/options/subtitleFontFace.title
 #: principal/options/captionFontFace.title
 msgid "Font face"
-msgstr ""
+msgstr "Накреслення шрифту"
 
 #: corresp/options/fontFamily.title
 #: multcorresp/options/fontFamily.title
@@ -723,92 +834,92 @@ msgstr ""
 #: principal/options/subtitleFontSize.title
 #: principal/options/captionFontSize.title
 msgid "Font size"
-msgstr ""
+msgstr "Розмір шрифту"
 
 #: principal/options/biplotType/formPlot.title
 msgid "Form"
-msgstr ""
+msgstr "Форми"
 
 #: R/principal.b.R
 msgid "Form Biplot"
-msgstr ""
+msgstr "Біплот форми"
 
 #: multcorresp/options/colorPalette/ggsci::aaas.title
 #: principal/options/colorPalette/ggsci::aaas.title
 msgid "Ggsci:AAAS"
-msgstr ""
+msgstr "Ggsci:AAAS"
 
 #: multcorresp/options/colorPalette/ggsci::bmj.title
 #: principal/options/colorPalette/ggsci::bmj.title
 msgid "Ggsci:BMJ"
-msgstr ""
+msgstr "Ggsci:BMJ"
 
 #: multcorresp/options/colorPalette/ggsci::jama.title
 #: principal/options/colorPalette/ggsci::jama.title
 msgid "Ggsci:JAMA"
-msgstr ""
+msgstr "Ggsci:JAMA"
 
 #: multcorresp/options/colorPalette/ggsci::jco.title
 #: principal/options/colorPalette/ggsci::jco.title
 msgid "Ggsci:JCO"
-msgstr ""
+msgstr "Ggsci:JCO"
 
 #: multcorresp/options/colorPalette/ggsci::lancet.title
 #: principal/options/colorPalette/ggsci::lancet.title
 msgid "Ggsci:Lancet"
-msgstr ""
+msgstr "Ggsci:Lancet"
 
 #: multcorresp/options/colorPalette/ggsci::nejm.title
 #: principal/options/colorPalette/ggsci::nejm.title
 msgid "Ggsci:NEJM"
-msgstr ""
+msgstr "Ggsci:NEJM"
 
 #: multcorresp/options/colorPalette/ggsci::npg.title
 #: principal/options/colorPalette/ggsci::npg.title
 msgid "Ggsci:NPG"
-msgstr ""
+msgstr "Ggsci:NPG"
 
 #: corresp/options/supColor/darkgray.title
 #: multcorresp/options/obsColor/gray.title
 #: principal/options/varColor/#999999.title
 #: principal/options/obsColor/#999999.title
 msgid "Gray"
-msgstr ""
+msgstr "Сірий"
 
 #: corresp/options/rowColor/forestgreen.title
 #: corresp/options/colColor/forestgreen.title
 #: principal/options/varColor/#4DAF4A.title
 #: principal/options/obsColor/#4DAF4A.title
 msgid "Green"
-msgstr ""
+msgstr "Зелений"
 
 #: multcorresp/options/colorPalette/GnBu.title
 #: principal/options/colorPalette/GnBu.title
 msgid "Green to Blue"
-msgstr ""
+msgstr "Від зеленого до синього"
 
 #: R/multcorresp.b.R
 msgid "Greenacre Correction"
-msgstr ""
+msgstr "Поправка Грінейкра"
 
 #: multcorresp/options/GreenacreAdj.title
 msgid "Greenacre correction"
-msgstr ""
+msgstr "Поправка Грінейкра"
 
 #: multcorresp/options/colorPalette/Greens.title
 #: principal/options/colorPalette/Greens.title
 msgid "Greens"
-msgstr ""
+msgstr "Відтінки зеленого"
 
 #: multcorresp/options/colorPalette/Greys.title
 #: principal/options/colorPalette/Greys.title
 msgid "Greys"
-msgstr ""
+msgstr "Відтінки сірого"
 
 #: principal/options/groupVar.title
 #: principal/ui[0][2].label
 msgid "Group"
-msgstr ""
+msgstr "Група"
 
 #: corresp/options/plotTheme/jmvHadley.title
 #: multcorresp/options/plotTheme/jmvHadley.title
@@ -820,29 +931,29 @@ msgstr ""
 #: multcorresp/options/method/Indicator.title
 #: multcorresp/ui[3][0][0]/method_indicator.label
 msgid "Indicator matrix"
-msgstr ""
+msgstr "Індикаторна матриця"
 
 #: R/multcorresp.b.R
 msgid "Indicator matrix method"
-msgstr ""
+msgstr "Метод індикаторної матриці"
 
 #: R/multcorresp.b.R
 #: corresp/results/eigenvalues.columns.title
 #: multcorresp/results/eigenvalues.columns.title
 msgid "Inertia"
-msgstr ""
+msgstr "Інерція"
 
 #: corresp/options/showInertia.title
 msgid "Inertia summary"
-msgstr ""
+msgstr "Зведення за інерцією"
 
 #: principal/results/summaryTable.columns.superTitle
 msgid "Initial Eigenvalues"
-msgstr ""
+msgstr "Початкові власні значення"
 
 #: package/datasets/Iris.name
 msgid "Iris"
-msgstr ""
+msgstr "Iris"
 
 #: corresp/options/titleFontFace/italic.title
 #: corresp/options/subtitleFontFace/italic.title
@@ -854,7 +965,7 @@ msgstr ""
 #: principal/options/subtitleFontFace/italic.title
 #: principal/options/captionFontFace/italic.title
 msgid "Italic"
-msgstr ""
+msgstr "Курсив"
 
 #: corresp/options/plotTheme/jmvDefault.title
 #: multcorresp/options/plotTheme/jmvDefault.title
@@ -865,48 +976,48 @@ msgstr ""
 #: principal/options/varColor/#A6C4F1.title
 #: principal/options/obsColor/#A6C4F1.title
 msgid "jmv Blue"
-msgstr ""
+msgstr "Синій jmv"
 
 #: multcorresp/options/colorPalette/jmv.title
 #: principal/options/colorPalette/jmv.title
 msgid "jmv Default"
-msgstr ""
+msgstr "За замовчуванням (jmv)"
 
 #: principal/options/varColor/#C5C5C5.title
 #: principal/options/obsColor/#C5C5C5.title
 msgid "jmv Gray"
-msgstr ""
+msgstr "Сірий jmv"
 
 #: principal/options/varColor/#88C38B.title
 #: principal/options/obsColor/#88C38B.title
 msgid "jmv Green"
-msgstr ""
+msgstr "Зелений jmv"
 
 #: principal/options/varColor/#E18A8A.title
 #: principal/options/obsColor/#E18A8A.title
 msgid "jmv Red"
-msgstr ""
+msgstr "Червоний jmv"
 
 #: principal/options/varColor/#F0CD8C.title
 #: principal/options/obsColor/#F0CD8C.title
 msgid "jmv Yellow"
-msgstr ""
+msgstr "Жовтий jmv"
 
 #: principal/options/kaiser.title
 msgid "Kaiser normalization"
-msgstr ""
+msgstr "Нормалізація Кайзера"
 
 #: R/principal.b.R
 msgid "Kaiser-Meyer-Olkin Measure of Sampling Adequacy (MSA)"
-msgstr ""
+msgstr "Міра адекватності вибірки Кайзера — Маєра — Олкіна (MSA)"
 
 #: principal/options/showKMO.title
 msgid "KMO & Bartlett's test"
-msgstr ""
+msgstr "Критерій KMO та Бартлетта"
 
 #: principal/results/kmoTable.title
 msgid "KMO & Bartlett's Test"
-msgstr ""
+msgstr "Критерій KMO та Бартлетта"
 
 #: corresp/options/labelSize.title
 #: multcorresp/options/labelVar.title
@@ -915,11 +1026,11 @@ msgstr ""
 #: principal/options/labelVar.title
 #: principal/ui[0][1].label
 msgid "Label"
-msgstr ""
+msgstr "Мітка"
 
 #: principal/options/labelColor.title
 msgid "Labels"
-msgstr ""
+msgstr "Мітки"
 
 #: corresp/options/titleAlign/0.title
 #: corresp/options/subtitleAlign/0.title
@@ -936,26 +1047,26 @@ msgstr ""
 #: principal/options/legendPosition/left.title
 #: principal/options/xAxisPosition/0.title
 msgid "Left"
-msgstr ""
+msgstr "Ліворуч"
 
 #: multcorresp/ui[7][0].label
 #: principal/ui[5][0].label
 msgid "Legend"
-msgstr ""
+msgstr "Легенда"
 
 #: multcorresp/ui[7].label
 #: principal/ui[5].label
 msgid "Legend & Axis Titles"
-msgstr ""
+msgstr "Назви легенди та осей"
 
 #: multcorresp/options/colorPalette/custom::lemovice.title
 #: principal/options/colorPalette/custom::lemovice.title
 msgid "Lémovice"
-msgstr ""
+msgstr "Lémovice"
 
 #: multcorresp/results/categories.columns.title
 msgid "Level"
-msgstr ""
+msgstr "Рівень"
 
 #: corresp/options/plotTheme/ggLight.title
 #: multcorresp/options/plotTheme/ggLight.title
@@ -966,53 +1077,53 @@ msgstr ""
 #: principal/options/varColor/#B3CDE3.title
 #: principal/options/obsColor/#B3CDE3.title
 msgid "Light Blue"
-msgstr ""
+msgstr "Світло-синій"
 
 #: principal/options/varColor/#E5D8BD.title
 #: principal/options/obsColor/#E5D8BD.title
 msgid "Light Brown"
-msgstr ""
+msgstr "Світло-коричневий"
 
 #: multcorresp/options/obsColor/lightgray.title
 #: principal/options/varColor/#F2F2F2.title
 #: principal/options/obsColor/#F2F2F2.title
 msgid "Light Gray"
-msgstr ""
+msgstr "Світло-сірий"
 
 #: principal/options/varColor/#CCEBC5.title
 #: principal/options/obsColor/#CCEBC5.title
 msgid "Light Green"
-msgstr ""
+msgstr "Світло-зелений"
 
 #: principal/options/varColor/#FED9A6.title
 #: principal/options/obsColor/#FED9A6.title
 msgid "Light Orange"
-msgstr ""
+msgstr "Світло-помаранчевий"
 
 #: principal/options/varColor/#FDDAEC.title
 #: principal/options/obsColor/#FDDAEC.title
 msgid "Light Pink"
-msgstr ""
+msgstr "Світло-рожевий"
 
 #: principal/options/varColor/#DECBE4.title
 #: principal/options/obsColor/#DECBE4.title
 msgid "Light Purple"
-msgstr ""
+msgstr "Світло-фіолетовий"
 
 #: principal/options/varColor/#FBB4AE.title
 #: principal/options/obsColor/#FBB4AE.title
 msgid "Light Red"
-msgstr ""
+msgstr "Світло-червоний"
 
 #: principal/options/varColor/#FFFFCC.title
 #: principal/options/obsColor/#FFFFCC.title
 msgid "Light Yellow"
-msgstr ""
+msgstr "Світло-жовтий"
 
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "Limited to the first 100 observations"
-msgstr ""
+msgstr "Обмежено першими 100 спостереженнями"
 
 #: corresp/options/plotTheme/ggLinedraw.title
 #: multcorresp/options/plotTheme/ggLinedraw.title
@@ -1024,11 +1135,11 @@ msgstr ""
 #: multcorresp/results/categories.columns.title
 #: multcorresp/results/observations.columns.title
 msgid "Mass"
-msgstr ""
+msgstr "Маса"
 
 #: R/multcorresp.b.R
 msgid "MCA Principal Coordinates ({method})"
-msgstr ""
+msgstr "Головні координати MCA ({method})"
 
 #: R/multcorresp.b.R
 msgid "MCA requires at least two dimensions with non-zero inertia."
@@ -1036,12 +1147,12 @@ msgstr ""
 
 #: R/multcorresp.b.R
 msgid "MCA Standard Coordinates ({method})"
-msgstr ""
+msgstr "Стандартні координати MCA ({method})"
 
 #: multcorresp/options/method.title
 #: multcorresp/ui[3][0].label
 msgid "Method"
-msgstr ""
+msgstr "Метод"
 
 #: corresp/options/plotTheme/jmvMinimal.title
 #: multcorresp/options/plotTheme/jmvMinimal.title
@@ -1052,7 +1163,7 @@ msgstr ""
 #: R/principal.b.R
 #: principal/options/rotation/entropy.title
 msgid "Minimum entropy"
-msgstr ""
+msgstr "Мінімальна ентропія"
 
 #: corresp/options/fontFamily/mono.title
 #: multcorresp/options/fontFamily/mono.title
@@ -1066,7 +1177,7 @@ msgstr ""
 #: multcorresp/ui.title
 #: multcorresp/results.title
 msgid "Multiple Correspondence Analysis"
-msgstr ""
+msgstr "Множинний аналіз відповідностей"
 
 #: package/analyses/principal.menuSubgroup
 #: package/analyses/corresp.menuSubgroup
@@ -1075,19 +1186,19 @@ msgstr ""
 #: multcorresp/options.menuSubgroup
 #: principal/options.menuSubgroup
 msgid "Multivariate"
-msgstr ""
+msgstr "Багатовимірний аналіз"
 
 #: R/principal.b.R
 msgid "No rotation used."
-msgstr ""
+msgstr "Обертання не застосовувалося."
 
 #: multcorresp/options/ggrepel.title
 msgid "Non-overlapping labels"
-msgstr ""
+msgstr "Мітки без перекриття"
 
 #: principal/options/rotation/none.title
 msgid "None"
-msgstr ""
+msgstr "Немає"
 
 #: corresp/options/titleFontFace/plain.title
 #: corresp/options/subtitleFontFace/plain.title
@@ -1099,7 +1210,7 @@ msgstr ""
 #: principal/options/subtitleFontFace/plain.title
 #: principal/options/captionFontFace/plain.title
 msgid "Normal"
-msgstr ""
+msgstr "Нормальний"
 
 #: corresp/options/normalization.title
 #: corresp/ui[3][0].label
@@ -1107,37 +1218,37 @@ msgstr ""
 #: multcorresp/ui[4][0].label
 #: principal/ui[8][0][0][0].label
 msgid "Normalization"
-msgstr ""
+msgstr "Нормалізація"
 
 #: R/principal.b.R
 msgid "Not enough complete observations to perform PCA."
-msgstr ""
+msgstr "Недостатньо повних спостережень для виконання PCA."
 
 #: R/corresp.b.R
 msgid "Not enough data to compute CA."
-msgstr ""
+msgstr "Недостатньо даних для обчислення CA."
 
 #: corresp/options/dimNum.title
 #: multcorresp/options/dimNum.title
 #: principal/options/dimNum.title
 msgid "Number of dimensions"
-msgstr ""
+msgstr "Кількість вимірів"
 
 #: R/corresp.b.R
 msgid "Number of dimensions must be less than or equal to {maxDim}."
-msgstr ""
+msgstr "Кількість вимірів має бути меншою або дорівнювати {maxDim}."
 
 #: multcorresp/results/obsCoordOV.title
 #: principal/results/obsCoordOV.title
 msgid "Observation Coordinates"
-msgstr ""
+msgstr "Координати спостережень"
 
 #: R/multcorresp.b.R
 #: R/principal.b.R
 #: multcorresp/results/obsplot.title
 #: principal/results/obsPlot.title
 msgid "Observation Plot"
-msgstr ""
+msgstr "Графік спостережень"
 
 #: multcorresp/options/obsTitleText.title
 #: multcorresp/options/obsSubtitleText.title
@@ -1146,27 +1257,27 @@ msgstr ""
 #: principal/options/obsSubtitleText.title
 #: principal/options/obsCaptionText.title
 msgid "Observation plot"
-msgstr ""
+msgstr "Графік спостережень"
 
 #: multcorresp/ui[6][0][1][1].label
 msgid "Observation Plot Options"
-msgstr ""
+msgstr "Параметри графіка спостережень"
 
 #: multcorresp/options/normalization/obsprincipal.title
 msgid "Observation principal"
-msgstr ""
+msgstr "Головна за спостереженнями"
 
 #: R/multcorresp.b.R
 msgid "Observation principal coordinates"
-msgstr ""
+msgstr "Головні координати спостережень"
 
 #: multcorresp/results/observations.title
 msgid "Observation Summary"
-msgstr ""
+msgstr "Зведення за спостереженнями"
 
 #: corresp/options/mode/obsTable.title
 msgid "Observation Table"
-msgstr ""
+msgstr "Таблиця спостережень"
 
 #: multcorresp/options/showObservations.title
 #: multcorresp/options/showObservationPlot.title
@@ -1176,65 +1287,65 @@ msgstr ""
 #: principal/options/obsLabelSize.title
 #: principal/results/obsTable.title
 msgid "Observations"
-msgstr ""
+msgstr "Спостереження"
 
 #: corresp/options/rowColor/darkorange1.title
 #: corresp/options/colColor/darkorange1.title
 #: principal/options/varColor/#FF7F00.title
 #: principal/options/obsColor/#FF7F00.title
 msgid "Orange"
-msgstr ""
+msgstr "Помаранчевий"
 
 #: multcorresp/options/colorPalette/PuOr.title
 #: principal/options/colorPalette/PuOr.title
 msgid "Orange and Purple"
-msgstr ""
+msgstr "Помаранчевий і фіолетовий"
 
 #: multcorresp/options/colorPalette/OrRd.title
 #: principal/options/colorPalette/OrRd.title
 msgid "Orange to Red"
-msgstr ""
+msgstr "Від помаранчевого до червоного"
 
 #: multcorresp/options/colorPalette/Oranges.title
 #: principal/options/colorPalette/Oranges.title
 msgid "Oranges"
-msgstr ""
+msgstr "Помаранчеві"
 
 #: multcorresp/results/eigenvalues.columns.superTitle
 msgid "Original Eigenvalues"
-msgstr ""
+msgstr "Вихідні власні значення"
 
 #: multcorresp/options/colorPalette/Paired.title
 #: principal/options/colorPalette/Paired.title
 msgid "Paired"
-msgstr ""
+msgstr "Парна"
 
 #: multcorresp/options/colorPalette.title
 #: principal/options/colorPalette.title
 msgid "Palette"
-msgstr ""
+msgstr "Палітра"
 
 #: principal/options/rotation/parsimax.title
 msgid "Parsimax"
-msgstr ""
+msgstr "Парсимакс"
 
 #: multcorresp/options/colorPalette/Pastel1.title
 #: principal/options/colorPalette/Pastel1.title
 msgid "Pastel 1"
-msgstr ""
+msgstr "Пастельна 1"
 
 #: multcorresp/options/colorPalette/Pastel2.title
 #: principal/options/colorPalette/Pastel2.title
 msgid "Pastel 2"
-msgstr ""
+msgstr "Пастельна 2"
 
 #: R/principal.b.R
 msgid "PCA Principal Coordinates"
-msgstr ""
+msgstr "Головні координати PCA"
 
 #: R/principal.b.R
 msgid "PCA Principal Coordinates ({rot})"
-msgstr ""
+msgstr "Головні координати PCA ({rot})"
 
 #: R/principal.b.R
 msgid "PCA requires at least two dimensions with non-zero variance."
@@ -1242,55 +1353,55 @@ msgstr ""
 
 #: R/principal.b.R
 msgid "PCA Standard Coordinates"
-msgstr ""
+msgstr "Стандартні координати PCA"
 
 #: R/principal.b.R
 msgid "PCA Standard Coordinates ({rot})"
-msgstr ""
+msgstr "Стандартні координати PCA ({rot})"
 
 #: corresp/options/rowColor/hotpink.title
 #: corresp/options/colColor/hotpink.title
 #: principal/options/varColor/#F781BF.title
 #: principal/options/obsColor/#F781BF.title
 msgid "Pink"
-msgstr ""
+msgstr "Рожевий"
 
 #: multcorresp/options/colorPalette/PiYG.title
 #: principal/options/colorPalette/PiYG.title
 msgid "Pink and Green"
-msgstr ""
+msgstr "Рожевий і зелений"
 
 #: multcorresp/ui[6][0][0][0].label
 msgid "Plot Color"
-msgstr ""
+msgstr "Колір графіка"
 
 #: principal/ui[4][0][1][0].label
 msgid "Plot Colors"
-msgstr ""
+msgstr "Кольори графіка"
 
 #: multcorresp/ui[6].label
 msgid "Plot Options"
-msgstr ""
+msgstr "Параметри графіка"
 
 #: corresp/ui[7].label
 #: multcorresp/ui[8].label
 #: principal/ui[6].label
 msgid "Plot Titles & Subtitles"
-msgstr ""
+msgstr "Назви та підзаголовки графіків"
 
 #: corresp/ui[4][1][0].label
 #: multcorresp/ui[5][1][0].label
 #: principal/ui[3][1][0].label
 msgid "Plots"
-msgstr ""
+msgstr "Графіки"
 
 #: principal/options/pointSize.title
 msgid "Point size"
-msgstr ""
+msgstr "Розмір точок"
 
 #: principal/options/obsColor.title
 msgid "Points"
-msgstr ""
+msgstr "Точки"
 
 #: corresp/options/xAxisPosition.title
 #: corresp/options/yAxisPosition.title
@@ -1301,12 +1412,12 @@ msgstr ""
 #: principal/options/xAxisPosition.title
 #: principal/options/yAxisPosition.title
 msgid "Position"
-msgstr ""
+msgstr "Положення"
 
 #: corresp/options/normalization/principal.title
 #: multcorresp/options/normalization/principal.title
 msgid "Principal"
-msgstr ""
+msgstr "Головна"
 
 #: package/analyses/principal.title
 #: package/analyses/principal.menuTitle
@@ -1314,63 +1425,63 @@ msgstr ""
 #: principal/ui.title
 #: principal/results.title
 msgid "Principal Component Analysis"
-msgstr ""
+msgstr "Аналіз головних компонент"
 
 #: R/multcorresp.b.R
 #: principal/results/loadingTable.notes.norm
 #: principal/results/obsTable.notes.norm
 msgid "Principal coordinates"
-msgstr ""
+msgstr "Головні координати"
 
 #: R/corresp.b.R
 msgid "Principal normalization"
-msgstr ""
+msgstr "Головна нормалізація"
 
 #: multcorresp/options/propPoint.title
 msgid "Proportional point size"
-msgstr ""
+msgstr "Пропорційний розмір точок"
 
 #: corresp/options/rowColor/purple.title
 #: corresp/options/colColor/purple.title
 #: principal/options/varColor/#984EA3.title
 #: principal/options/obsColor/#984EA3.title
 msgid "Purple"
-msgstr ""
+msgstr "Фіолетовий"
 
 #: multcorresp/options/colorPalette/PRGn.title
 #: principal/options/colorPalette/PRGn.title
 msgid "Purple and Green"
-msgstr ""
+msgstr "Фіолетовий і зелений"
 
 #: multcorresp/options/colorPalette/PuBu.title
 #: principal/options/colorPalette/PuBu.title
 msgid "Purple to Blue"
-msgstr ""
+msgstr "Від фіолетового до синього"
 
 #: multcorresp/options/colorPalette/PuBuGn.title
 #: principal/options/colorPalette/PuBuGn.title
 msgid "Purple to Green"
-msgstr ""
+msgstr "Від фіолетового до зеленого"
 
 #: multcorresp/options/colorPalette/PuRd.title
 #: principal/options/colorPalette/PuRd.title
 msgid "Purple to Red"
-msgstr ""
+msgstr "Від фіолетового до червоного"
 
 #: multcorresp/options/colorPalette/Purples.title
 #: principal/options/colorPalette/Purples.title
 msgid "Purples"
-msgstr ""
+msgstr "Фіолетові"
 
 #: R/corresp.b.R
 #: multcorresp/results/categories.columns.title
 #: multcorresp/results/observations.columns.title
 msgid "QLT"
-msgstr ""
+msgstr "QLT"
 
 #: principal/options/rotation/quartimax.title
 msgid "Quartimax"
-msgstr ""
+msgstr "Квартимакс"
 
 #: corresp/options/rowColor/red.title
 #: corresp/options/colColor/red.title
@@ -1378,43 +1489,43 @@ msgstr ""
 #: principal/options/varColor/#E41A1C.title
 #: principal/options/obsColor/#E41A1C.title
 msgid "Red"
-msgstr ""
+msgstr "Червоний"
 
 #: multcorresp/options/colorPalette/RdBu.title
 #: principal/options/colorPalette/RdBu.title
 msgid "Red and Blue"
-msgstr ""
+msgstr "Червоний і синій"
 
 #: multcorresp/options/colorPalette/RdGy.title
 #: principal/options/colorPalette/RdGy.title
 msgid "Red and Gray"
-msgstr ""
+msgstr "Червоний і сірий"
 
 #: multcorresp/options/colorPalette/RdPu.title
 #: principal/options/colorPalette/RdPu.title
 msgid "Red to Purple"
-msgstr ""
+msgstr "Від червоного до фіолетового"
 
 #: multcorresp/options/colorPalette/RdYlBu.title
 #: principal/options/colorPalette/RdYlBu.title
 msgid "Red, Yellow, Blue"
-msgstr ""
+msgstr "Червоний, жовтий, синій"
 
 #: multcorresp/options/colorPalette/RdYlGn.title
 #: principal/options/colorPalette/RdYlGn.title
 msgid "Red, Yellow, Green"
-msgstr ""
+msgstr "Червоний, жовтий, зелений"
 
 #: multcorresp/options/colorPalette/Reds.title
 #: principal/options/colorPalette/Reds.title
 msgid "Reds"
-msgstr ""
+msgstr "Червоні"
 
 #: R/corresp.b.R
 #: multcorresp/results/categories.columns.title
 #: multcorresp/results/observations.columns.title
 msgid "Rel. Inertia"
-msgstr ""
+msgstr "Відн. інерція"
 
 #: corresp/options/titleAlign/1.title
 #: corresp/options/subtitleAlign/1.title
@@ -1431,90 +1542,91 @@ msgstr ""
 #: principal/options/legendPosition/right.title
 #: principal/options/xAxisPosition/1.title
 msgid "Right"
-msgstr ""
+msgstr "Праворуч"
 
 #: principal/options/stataRotation.title
 msgid "Rotate eigenvectors"
-msgstr ""
+msgstr "Обертати власні вектори"
 
 #: principal/options/rotation.title
 #: principal/ui[2][1][0].label
 #: principal/ui[8][0][1][0].label
 msgid "Rotation"
-msgstr ""
+msgstr "Обертання"
 
 #: corresp/options/rowColor.title
 msgid "Row"
-msgstr ""
+msgstr "Рядок"
 
 #: R/corresp.b.R
 msgid "Row and Column Points for {rows} and {cols}"
-msgstr ""
+msgstr "Точки рядків і стовпців для {rows} та {cols}"
 
 #: corresp/options/showProfiles.title
 msgid "Row and column profiles"
-msgstr ""
+msgstr "Профілі рядків і стовпців"
 
 #: corresp/options/showSummaries.title
 msgid "Row and column summaries"
-msgstr ""
+msgstr "Зведення за рядками та стовпцями"
 
 #: corresp/options/rowLabels.title
 #: corresp/ui/mode/contTable[0][0][1].label
 msgid "Row Labels"
-msgstr ""
+msgstr "Мітки рядків"
 
 #: R/corresp.b.R
 msgid "Row labels may not be missing."
-msgstr ""
+msgstr "Мітки рядків не можуть бути пропущеними."
 
 #: R/corresp.b.R
 msgid "Row labels must be unique."
-msgstr ""
+msgstr "Мітки рядків мають бути унікальними."
 
 #: corresp/options/showRowPlot.title
 #: corresp/options/rowTitleText.title
 #: corresp/options/rowSubtitleText.title
 #: corresp/options/rowCaptionText.title
 msgid "Row plot"
-msgstr ""
+msgstr "Графік рядків"
 
 #: corresp/results/rowplot.title
 msgid "Row Plot"
-msgstr ""
+msgstr "Графік рядків"
 
 #: R/corresp.b.R
 msgid "Row Points for {rows}"
-msgstr ""
+msgstr "Точки рядків для {rows}"
 
 #: corresp/options/normalization/rowprincipal.title
 msgid "Row principal"
-msgstr ""
+msgstr "Головна за рядками"
 
 #: R/corresp.b.R
 msgid "Row principal normalization"
-msgstr ""
+msgstr "Головна нормалізація за рядками"
 
 #: corresp/results/rowProfiles.title
 msgid "Row Profiles"
-msgstr ""
+msgstr "Профілі рядків"
 
 #: corresp/results/rowSummary.title
 msgid "Row Summary"
-msgstr ""
+msgstr "Зведення за рядками"
 
 #: R/corresp.b.R
 msgid "Row weights are ignored when the data is a contingency table."
 msgstr ""
+"Ваги рядків ігноруються, якщо дані подано у вигляді таблиці спряженості."
 
 #: corresp/options/rows.title
 #: corresp/ui/mode/obsTable[0][0][0].label
 msgid "Rows"
-msgstr ""
+msgstr "Рядки"
 
 #: principal/options/labelColor/none.title
 msgid "Same as point/arrow"
-msgstr ""
+msgstr "Як у точки/стрілки"
 
 #: corresp/options/fontFamily/sans.title
 #: multcorresp/options/fontFamily/sans.title
@@ -1525,24 +1637,24 @@ msgstr ""
 #: multcorresp/ui[10].label
 #: principal/ui[9].label
 msgid "Save"
-msgstr ""
+msgstr "Зберегти"
 
 #: multcorresp/options/obsCoordOV.title
 #: principal/options/obsCoordOV.title
 msgid "Save observation coordinates"
-msgstr ""
+msgstr "Зберегти координати спостережень"
 
 #: R/principal.b.R
 #: principal/results/screePlot.title
 msgid "Scree Plot"
-msgstr ""
+msgstr "Графік власних значень"
 
 #: principal/options/showScreePlot.title
 #: principal/options/screeTitleText.title
 #: principal/options/screeSubtitleText.title
 #: principal/options/screeCaptionText.title
 msgid "Scree plot"
-msgstr ""
+msgstr "Графік власних значень"
 
 #: corresp/options/fontFamily/serif.title
 #: multcorresp/options/fontFamily/serif.title
@@ -1553,21 +1665,21 @@ msgstr ""
 #: multcorresp/options/colorPalette/Set1.title
 #: principal/options/colorPalette/Set1.title
 msgid "Set 1"
-msgstr ""
+msgstr "Набір 1"
 
 #: multcorresp/options/colorPalette/Set2.title
 #: principal/options/colorPalette/Set2.title
 msgid "Set 2"
-msgstr ""
+msgstr "Набір 2"
 
 #: multcorresp/options/colorPalette/Set3.title
 #: principal/options/colorPalette/Set3.title
 msgid "Set 3"
-msgstr ""
+msgstr "Набір 3"
 
 #: corresp/results/eigenvalues.columns.title
 msgid "Singular Value"
-msgstr ""
+msgstr "Сингулярне значення"
 
 #: corresp/options/xAxisFontSize.title
 #: corresp/options/yAxisFontSize.title
@@ -1578,29 +1690,29 @@ msgstr ""
 #: principal/options/xAxisFontSize.title
 #: principal/options/yAxisFontSize.title
 msgid "Size"
-msgstr ""
+msgstr "Розмір"
 
 #: principal/ui[4].label
 msgid "Sizes & Colors"
-msgstr ""
+msgstr "Розміри та кольори"
 
 #: package/datasets/Smoking(contingencytable).name
 msgid "Smoking (contingency table)"
-msgstr ""
+msgstr "Smoking (таблиця спряженості)"
 
 #: package/datasets/Smoking(observationtable).name
 msgid "Smoking (observation table)"
-msgstr ""
+msgstr "Smoking (таблиця спостережень)"
 
 #: corresp/ui[1][0].label
 #: multcorresp/ui[2][0].label
 #: principal/ui[2][0][0].label
 msgid "Solution"
-msgstr ""
+msgstr "Розв'язок"
 
 #: R/corresp.b.R
 msgid "Some categories have zero counts and must be removed."
-msgstr ""
+msgstr "Деякі категорії мають нульові частоти й мають бути вилучені."
 
 #: R/corresp.b.R
 msgid "Some expected counts are less than 5. The χ² test may not be valid."
@@ -1611,15 +1723,18 @@ msgid ""
 "Some row or column names end with \"*\", which is also used to mark "
 "supplementary rows and columns. Consider renaming them to avoid confusion."
 msgstr ""
+"Деякі назви рядків або стовпців закінчуються на \"*\", що також "
+"використовується для позначення додаткових рядків і стовпців. Рекомендується "
+"перейменувати їх, щоб уникнути плутанини."
 
 #: R/corresp.b.R
 msgid "Some values are missing from the contingency table."
-msgstr ""
+msgstr "У таблиці спряженості відсутні деякі значення."
 
 #: multcorresp/options/colorPalette/Spectral.title
 #: principal/options/colorPalette/Spectral.title
 msgid "Spectral"
-msgstr ""
+msgstr "Спектральна"
 
 #: corresp/options/plotTheme/jmvSpss.title
 #: multcorresp/options/plotTheme/jmvSpss.title
@@ -1629,53 +1744,53 @@ msgstr ""
 
 #: principal/results/summaryTable.columns.title
 msgid "SS Loadings"
-msgstr ""
+msgstr "Сума квадратів навантажень"
 
 #: corresp/options/normalization/standard.title
 #: multcorresp/options/normalization/standard.title
 msgid "Standard"
-msgstr ""
+msgstr "Стандартна"
 
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "Standard coordinates"
-msgstr ""
+msgstr "Стандартні координати"
 
 #: R/corresp.b.R
 msgid "Standard normalization"
-msgstr ""
+msgstr "Стандартна нормалізація"
 
 #: principal/options/stdLoadings.title
 msgid "Standardize loadings (eigenvectors)"
-msgstr ""
+msgstr "Стандартизувати навантаження (власні вектори)"
 
 #: principal/options/stdScores.title
 msgid "Standardize scores"
-msgstr ""
+msgstr "Стандартизувати оцінки"
 
 #: principal/options/stdVariables.title
 msgid "Standardize variables"
-msgstr ""
+msgstr "Стандартизувати змінні"
 
 #: principal/results/kmoTable.columns.title
 msgid "Statistic"
-msgstr ""
+msgstr "Статистика"
 
 #: principal/options/biplotStretch.title
 msgid "Stretch arrows by"
-msgstr ""
+msgstr "Розтягнути стрілки на"
 
 #: corresp/ui[7][1][1][0].label
 #: multcorresp/ui[8][1][1][0].label
 #: principal/ui[6][1][1][0].label
 msgid "Subtitle Style"
-msgstr ""
+msgstr "Стиль підзаголовка"
 
 #: corresp/ui[7][1][0][0].label
 #: multcorresp/ui[8][1][0][0].label
 #: principal/ui[6][1][0][0].label
 msgid "Subtitle Text"
-msgstr ""
+msgstr "Текст підзаголовка"
 
 #: corresp/results/eigenvalues.title
 #: multcorresp/options/showSummary.title
@@ -1683,86 +1798,87 @@ msgstr ""
 #: principal/options/showSummary.title
 #: principal/results/summaryTable.title
 msgid "Summary"
-msgstr ""
+msgstr "Зведення"
 
 #: corresp/options/supColor.title
 msgid "Supplementary"
-msgstr ""
+msgstr "Додаткові"
 
 #: R/corresp.b.R
 msgid "Supplementary column numbers must be a list of numbers, e.g. 1,2,9"
-msgstr ""
+msgstr "Номери додаткових стовпців мають бути списком чисел, наприклад 1,2,9"
 
 #: R/corresp.b.R
 msgid "Supplementary column numbers must be between 1 and {nmax}."
-msgstr ""
+msgstr "Номери додаткових стовпців мають бути в межах від 1 до {nmax}."
 
 #: R/corresp.b.R
 #: corresp/options/supplementaryCols.title
 msgid "Supplementary columns"
-msgstr ""
+msgstr "Додаткові стовпці"
 
 #: corresp/ui[2][0].label
 msgid "Supplementary Points"
-msgstr ""
+msgstr "Додаткові точки"
 
 #: R/corresp.b.R
 msgid "Supplementary row numbers must be a list of numbers, e.g. 1,2,9"
-msgstr ""
+msgstr "Номери додаткових рядків мають бути списком чисел, наприклад 1,2,9"
 
 #: R/corresp.b.R
 msgid "Supplementary row numbers must be between 1 and {nmax}."
-msgstr ""
+msgstr "Номери додаткових рядків мають бути в межах від 1 до {nmax}."
 
 #: R/corresp.b.R
 #: corresp/options/supplementaryRows.title
 msgid "Supplementary rows"
-msgstr ""
+msgstr "Додаткові рядки"
 
 #: R/corresp.b.R
 msgid "Supplementary rows/columns"
-msgstr ""
+msgstr "Додаткові рядки/стовпці"
 
 #: R/multcorresp.b.R
 msgid "Supplementary variables"
-msgstr ""
+msgstr "Додаткові змінні"
 
 #: multcorresp/options/supplVars.title
 #: multcorresp/ui[0][1].label
 msgid "Supplementary Variables"
-msgstr ""
+msgstr "Додаткові змінні"
 
 #: corresp/options/normalization/symmetric.title
 msgid "Symmetric"
-msgstr ""
+msgstr "Симетрична"
 
 #: R/corresp.b.R
 msgid "Symmetric normalization"
-msgstr ""
+msgstr "Симетрична нормалізація"
 
 #: corresp/ui[4][0][0].label
 #: multcorresp/ui[5][0][0].label
 #: principal/ui[3][0][0].label
 msgid "Tables"
-msgstr ""
+msgstr "Таблиці"
 
 #: corresp/ui[5][0][0][0].label
 #: multcorresp/ui[6][0][0][1].label
 #: principal/ui[4][0][0][0].label
 msgid "Text Size"
-msgstr ""
+msgstr "Розмір тексту"
 
 #: corresp/ui[5].label
 msgid "Text Size & Colors"
-msgstr ""
+msgstr "Розмір тексту та кольори"
 
 #: R/corresp.b.R
 msgid "The category names {names} are reserved. Please rename these categories."
 msgstr ""
+"Назви категорій {names} зарезервовані. Будь ласка, перейменуйте ці категорії."
 
 #: R/principal.b.R
 msgid "The correlation matrix is nearly singular. Computations may not be accurate."
-msgstr ""
+msgstr "Кореляційна матриця майже вироджена. Обчислення можуть бути неточними."
 
 #: R/principal.b.R
 msgid "The correlation matrix is singular: these statistics cannot be computed."
@@ -1777,6 +1893,8 @@ msgid ""
 "The following variable(s) are constant and cannot be used in a principal "
 "component analysis: {vars}."
 msgstr ""
+"Наступні змінні є константами і не можуть використовуватися в аналізі "
+"головних компонент: {vars}."
 
 #: R/multcorresp.b.R
 msgid ""
@@ -1787,19 +1905,19 @@ msgstr ""
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "The number of dimensions cannot be greater than {max}."
-msgstr ""
+msgstr "Кількість вимірів не може перевищувати {max}."
 
 #: R/principal.b.R
 msgid "The number of dimensions cannot be greater than the number of observations."
-msgstr ""
+msgstr "Кількість вимірів не може перевищувати кількість спостережень."
 
 #: R/principal.b.R
 msgid "The number of dimensions cannot be greater than the number of variables."
-msgstr ""
+msgstr "Кількість вимірів не може перевищувати кількість змінних."
 
 #: R/corresp.b.R
 msgid "The χ² statistic is equal to zero."
-msgstr ""
+msgstr "Статистика χ² дорівнює нулю."
 
 #: corresp/options/plotTheme.title
 #: corresp/ui[8].label
@@ -1813,54 +1931,54 @@ msgstr ""
 #: multcorresp/options/colorPalette/tidy::alger.title
 #: principal/options/colorPalette/tidy::alger.title
 msgid "Tidy:Alger"
-msgstr ""
+msgstr "Tidy:Alger"
 
 #: multcorresp/options/colorPalette/tidy::apple.title
 #: principal/options/colorPalette/tidy::apple.title
 msgid "Tidy:Apple"
-msgstr ""
+msgstr "Tidy:Apple"
 
 #: multcorresp/options/colorPalette/tidy::candy.title
 #: principal/options/colorPalette/tidy::candy.title
 msgid "Tidy:Candy"
-msgstr ""
+msgstr "Tidy:Candy"
 
 #: multcorresp/options/colorPalette/tidy::friendly.title
 #: principal/options/colorPalette/tidy::friendly.title
 msgid "Tidy:Friendly"
-msgstr ""
+msgstr "Tidy:Friendly"
 
 #: multcorresp/options/colorPalette/tidy::ibm.title
 #: principal/options/colorPalette/tidy::ibm.title
 msgid "Tidy:Ibm"
-msgstr ""
+msgstr "Tidy:Ibm"
 
 #: multcorresp/options/colorPalette/tidy::metro.title
 #: principal/options/colorPalette/tidy::metro.title
 msgid "Tidy:Metro"
-msgstr ""
+msgstr "Tidy:Metro"
 
 #: multcorresp/options/colorPalette/tidy::rainbow.title
 #: principal/options/colorPalette/tidy::rainbow.title
 msgid "Tidy:Rainbow"
-msgstr ""
+msgstr "Tidy:Rainbow"
 
 #: multcorresp/options/colorPalette/tidy::seaside.title
 #: principal/options/colorPalette/tidy::seaside.title
 msgid "Tidy:Seaside"
-msgstr ""
+msgstr "Tidy:Seaside"
 
 #: corresp/ui[7][0][1][0].label
 #: multcorresp/ui[8][0][1][0].label
 #: principal/ui[6][0][1][0].label
 msgid "Title Style"
-msgstr ""
+msgstr "Стиль назви"
 
 #: corresp/ui[7][0][0][0].label
 #: multcorresp/ui[8][0][0][0].label
 #: principal/ui[6][0][0][0].label
 msgid "Title Text"
-msgstr ""
+msgstr "Текст назви"
 
 #: corresp/options/yAxisPosition/1.title
 #: multcorresp/options/legendPosition/top.title
@@ -1868,69 +1986,69 @@ msgstr ""
 #: principal/options/legendPosition/top.title
 #: principal/options/yAxisPosition/1.title
 msgid "Top"
-msgstr ""
+msgstr "Зверху"
 
 #: R/corresp.b.R
 #: R/multcorresp.b.R
 msgid "Total"
-msgstr ""
+msgstr "Усього"
 
 #: R/corresp.b.R
 msgid "Unable to compute correspondence analysis for the selected data."
-msgstr ""
+msgstr "Неможливо виконати аналіз відповідностей для вибраних даних."
 
 #: R/multcorresp.b.R
 msgid "Unable to compute MCA because of too many missing values."
-msgstr ""
+msgstr "Неможливо виконати MCA через надто велику кількість пропущених значень."
 
 #: R/multcorresp.b.R
 msgid "Unable to compute MCA for the selected variables."
-msgstr ""
+msgstr "Неможливо виконати MCA для вибраних змінних."
 
 #: R/principal.b.R
 msgid "Unable to compute principal components for the selected variables."
-msgstr ""
+msgstr "Неможливо обчислити головні компоненти для вибраних змінних."
 
 #: R/principal.b.R
 msgid "Unable to compute the correlation matrix."
-msgstr ""
+msgstr "Неможливо обчислити кореляційну матрицю."
 
 #: R/corresp.b.R
 msgid "Unable to compute the χ² statistic."
-msgstr ""
+msgstr "Не вдалося обчислити статистику χ²."
 
 #: R/principal.b.R
 msgid "Unable to use {rotation} rotation."
-msgstr ""
+msgstr "Неможливо застосувати обертання {rotation}."
 
 #: multcorresp/results/discrim.columns.title
 msgid "Variable"
-msgstr ""
+msgstr "Змінна"
 
 #: corresp/options/descAsVarName.title
 #: multcorresp/options/descAsVarName.title
 #: principal/options/descAsVarName.title
 msgid "Variable descriptions as names"
-msgstr ""
+msgstr "Описи змінних як назви"
 
 #: multcorresp/options/showDiscriminations.title
 #: multcorresp/options/showDiscriminationPlot.title
 msgid "Variable discriminations"
-msgstr ""
+msgstr "Дискримінація змінних"
 
 #: multcorresp/results/discrim.title
 msgid "Variable Discriminations"
-msgstr ""
+msgstr "Дискримінація змінних"
 
 #: principal/options/varTitleText.title
 #: principal/options/varSubtitleText.title
 #: principal/options/varCaptionText.title
 msgid "Variable plot"
-msgstr ""
+msgstr "Графік змінних"
 
 #: principal/results/varPlot.title
 msgid "Variable Plot"
-msgstr ""
+msgstr "Графік змінних"
 
 #: R/multcorresp.b.R
 #: multcorresp/options/vars.title
@@ -1942,11 +2060,11 @@ msgstr ""
 #: principal/ui[0][0].label
 #: principal/results/loadingTable.title
 msgid "Variables"
-msgstr ""
+msgstr "Змінні"
 
 #: principal/options/rotation/Varimax.title
 msgid "Varimax"
-msgstr ""
+msgstr "Варимакс"
 
 #: package/analyses/principal.menuGroup
 #: package/analyses/corresp.menuGroup
@@ -1955,40 +2073,40 @@ msgstr ""
 #: multcorresp/options.menuGroup
 #: principal/options.menuGroup
 msgid "vijMulti"
-msgstr ""
+msgstr "vijMulti"
 
 #: package.title
 msgid "vijMulti: Multivariate Data Analyses"
-msgstr ""
+msgstr "vijMulti: багатовимірний аналіз даних"
 
 #: multcorresp/options/colorPalette/viridis::inferno.title
 #: principal/options/colorPalette/viridis::inferno.title
 msgid "Viridis:Inferno"
-msgstr ""
+msgstr "Viridis:Inferno"
 
 #: multcorresp/options/colorPalette/viridis::magma.title
 #: principal/options/colorPalette/viridis::magma.title
 msgid "Viridis:Magma"
-msgstr ""
+msgstr "Viridis:Magma"
 
 #: multcorresp/options/colorPalette/viridis::plasma.title
 #: principal/options/colorPalette/viridis::plasma.title
 msgid "Viridis:Plasma"
-msgstr ""
+msgstr "Viridis:Plasma"
 
 #: multcorresp/options/colorPalette/viridis::turbo.title
 #: principal/options/colorPalette/viridis::turbo.title
 msgid "Viridis:Turbo"
-msgstr ""
+msgstr "Viridis:Turbo"
 
 #: multcorresp/options/colorPalette/viridis::viridis.title
 #: principal/options/colorPalette/viridis::viridis.title
 msgid "Viridis:Viridis"
-msgstr ""
+msgstr "Viridis:Viridis"
 
 #: corresp/options/supColor/white.title
 msgid "White"
-msgstr ""
+msgstr "Білий"
 
 #: corresp/options/xaxis.title
 #: corresp/ui[6][0].label
@@ -1997,17 +2115,17 @@ msgstr ""
 #: principal/options/xaxis.title
 #: principal/ui[5][1].label
 msgid "X-Axis"
-msgstr ""
+msgstr "Вісь X"
 
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "X-Axis and Y-Axis cannot be equal."
-msgstr ""
+msgstr "Вісь X та вісь Y не можуть збігатися."
 
 #: R/multcorresp.b.R
 #: R/principal.b.R
 msgid "X-Axis and Y-Axis cannot be greater than the number of dimensions."
-msgstr ""
+msgstr "Номери осей X та Y не можуть перевищувати кількість вимірів."
 
 #: corresp/options/yaxis.title
 #: corresp/ui[6][1].label
@@ -2016,35 +2134,35 @@ msgstr ""
 #: principal/options/yaxis.title
 #: principal/ui[5][2].label
 msgid "Y-Axis"
-msgstr ""
+msgstr "Вісь Y"
 
 #: corresp/options/supColor/yellow2.title
 #: principal/options/varColor/#FFFF33.title
 #: principal/options/obsColor/#FFFF33.title
 msgid "Yellow"
-msgstr ""
+msgstr "Жовтий"
 
 #: multcorresp/options/colorPalette/YlGnBu.title
 #: principal/options/colorPalette/YlGnBu.title
 msgid "Yellow to Blue"
-msgstr ""
+msgstr "Від жовтого до синього"
 
 #: multcorresp/options/colorPalette/YlOrBr.title
 #: principal/options/colorPalette/YlOrBr.title
 msgid "Yellow to Brown"
-msgstr ""
+msgstr "Від жовтого до коричневого"
 
 #: multcorresp/options/colorPalette/YlGn.title
 #: principal/options/colorPalette/YlGn.title
 msgid "Yellow to Green"
-msgstr ""
+msgstr "Від жовтого до зеленого"
 
 #: multcorresp/options/colorPalette/YlOrRd.title
 #: principal/options/colorPalette/YlOrRd.title
 msgid "Yellow to Red"
-msgstr ""
+msgstr "Від жовтого до червоного"
 
 #: corresp/options/showChisq.title
 #: corresp/results/chisq.title
 msgid "χ² Test"
-msgstr ""
+msgstr "Критерій χ²"
