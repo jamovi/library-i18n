@@ -13,13 +13,7 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.12.dev0\n"
 
-#: R/areachart.b.R
-#: R/barchart.b.R
-#: R/barplot.b.R
-#: R/linechart.b.R
-#: R/lollipop.b.R
-#: R/mosaic.b.R
-#: R/piechart.b.R
+#: R/utilsData.R
 msgid "\"{var}\" is a reserved name. Please rename this variable."
 msgstr ""
 "«{var}» – зарезервированное имя. Пожалуйста, переименуйте эту переменную."
@@ -91,12 +85,15 @@ msgstr "{var} не имеет допустимого формата даты."
 #: lollipop/options/facetNumber.title
 #: mosaic/options/facetNumber.title
 #: piechart/options/facetNumber.title
+#: qqplot/options/facetNumber.title
 #: scatterplot/options/facetNumber.title
 msgid "# of rows/columns"
 msgstr "# строки/столбцы"
 
 #: barchart/ui[3][0][0]/errorBars_ci/ciLevel.suffix
+#: barplot/ui[4][0][0][1]/lump_prop/lumpProp.suffix
 #: barplot/results/frequencies.columns.title
+#: piechart/ui[4][0][0][0]/lump_prop/lumpProp.suffix
 #: piechart/results/frequencies.columns.title
 msgid "%"
 msgstr "%"
@@ -255,6 +252,63 @@ msgstr ""
 "доступен на вкладке <strong>Графики</strong>.</p> <p>Исходный код проекта (и "
 "журнал изменений) доступен по адресу <a href=\"https://github.com/vjalby/"
 "vijPlots\" target=\"_blank\">Github</a>.</p>"
+
+#: R/qqplot.b.R
+msgid ""
+"<p>The points, reference lines and confidence bands are computed with the "
+"methods of the <a href = \"https://CRAN.R-project.org/package=qqplotr\" "
+"target=\"_blank\">qqplotr R package</a> by Alexandre Almeida, Adam Loy and "
+"Heike Hofmann, the ELL bands with the <a href = "
+"\"https://CRAN.R-project.org/package=qqconf\" target=\"_blank\">qqconf R "
+"package</a>. In-depth information can be found in the documentation of these "
+"packages on CRAN site.</p>\n"
+"<p><strong>Reference line:</strong> Draws either the <em>identity line</em> "
+"(y = x) or the commonly-used <em>Q-Q line</em> that intercepts two data "
+"quantiles (Q<sub>0.25</sub> and Q<sub>0.75</sub>). P-P plot only supports "
+"identity line.</p>\n"
+"<p><strong>Confidence band:</strong> Draws a confidence band around the "
+"reference line. Several methods are available to compute the confidence "
+"band:</p>\n"
+"<ul>\n"
+"<li><strong><em>Pointwise</em></strong> constructs pointwise confidence "
+"bands based on Normal confidence intervals;</li>\n"
+"<li><strong><em>Bootstrap</em></strong> creates pointwise confidence bands "
+"based on a parametric bootstrap;</li>\n"
+"<li><strong><em>Kolmogorov-Smirnov</em></strong> band is based on the "
+"Kolmogorov-Smirnov test;</li>\n"
+"<li><strong><em>Tail-Sensitive</em></strong> constructs a tail-sensitive "
+"confidence bands but is only valid for Normal Q-Q plots;</li>\n"
+"<li><strong><em>Equal Local Levels (ELL)</em></strong> constructs "
+"simultaneous bands using the equal local levels.</li>\n"
+"</ul>\n"
+"<p>P-P plots only support \"ELL\" and \"Bootstrap\" methods.</p>\n"
+"<p><strong>Detrended plot:</strong> The objects are <em>detrended</em> "
+"according to the reference line. This procedure may help reducing visual "
+"bias caused by the orthogonal distances from the points to the reference "
+"line.</p>\n"
+"<p><strong>Parameter values:</strong> The distribution parameters can be "
+"estimated from data using:</p>\n"
+"<ul>\n"
+"<li><strong>Maximum Likelihood Method</strong> (using MASS package; minimum "
+"and maximum for \"uniform\") : it should work with all distributions but "
+"\"t\";</li>\n"
+"<li><strong>Method of Moments</strong> for moment based parameters : it "
+"should work with \"normal\", \"log-normal\", \"Beta\", \"Exponential\", "
+"\"Gamma\", \"Logistic\" and \"Uniform\" distributions;</li>\n"
+"</ul>\n"
+"<p>or entered by user:</p>\n"
+"<ul>\n"
+"<li><strong>Parameter 1:</strong> mean (Normal), meanlog (Log-normal), "
+"shape1 (Beta), location (Cauchy, Logistic), df (Chi-squared, Student), df1 "
+"(F), rate (Exponential), shape (Gamma, Weibull) and min (Uniform);</li>\n"
+"<li><strong>Parameter 2:</strong> sd (normal), sdlog (Log-normal), shape2 "
+"(Beta), scale (Cauchy, Logistic), df2 (F), rate (Gamma), scale (Weibull) and "
+"max (Uniform).</li>\n"
+"</ul>\n"
+"<p><strong>Grouping variable:</strong> The data are standardized and the "
+"parameters estimated within each group; parameter values entered by the user "
+"are common to all groups.</p>"
+msgstr ""
 
 #: R/corresp.b.R
 msgid ""
@@ -494,107 +548,6 @@ msgstr ""
 "<p>Пример файла включен в открытие > Библиотека данных > vijPlots > Credit "
 "Cards</p>"
 
-#: R/qqplot.b.R
-msgid ""
-"<p>This module uses <a href = \"https://CRAN.R-project.org/package=qqplotr\" "
-"target=\"_blank\">qqplotr R package</a> by Alexandre Almeida, Adam Loy and "
-"Heike Hofmann. In-depth information can be found in the package "
-"documentation on CRAN site.</p>\n"
-"<p><strong>Reference line:</strong> Draws either the <em>identity line</em> "
-"(y = x) or the commonly-used <em>Q-Q line</em> that intercepts two data "
-"quantiles (Q<sub>0.25</sub> and Q<sub>0.75</sub>). P-P plot only supports "
-"identity line.</p>\n"
-"<p><strong>Confidence band:</strong> Draws a confidence band around the "
-"reference line. qqplotr package provides several methods to compute the "
-"confidence band:</p>\n"
-"<ul>\n"
-"<li><strong><em>Pointwise</em></strong> constructs pointwise confidence "
-"bands based on Normal confidence intervals;</li>\n"
-"<li><strong><em>Bootstrap</em></strong> creates pointwise confidence bands "
-"based on a parametric bootstrap;</li>\n"
-"<li><strong><em>Kolmogorov-Smirnov</em></strong> band is based on the "
-"Kolmogorov-Smirnov test;</li>\n"
-"<li><strong><em>Tail-Sensitive</em></strong> constructs a tail-sensitive "
-"confidence bands but is only implemented for Normal Q-Q plots;</li>\n"
-"<li><strong><em>Equal Local Levels (ELL)</em></strong> constructs "
-"simultaneous bands using the equal local levels.</li>\n"
-"</ul>\n"
-"<p>P-P plots only support \"ELL\" and \"Bootstrap\" methods.</p>\n"
-"<p><strong>Detrended plot:</strong> The objects are <em>detrended</em> "
-"according to the reference line. This procedure may help reducing visual "
-"bias caused by the orthogonal distances from the points to the reference "
-"line.</p>\n"
-"<p><strong>Parameter values:</strong> The distribution parameters can be "
-"estimated from data using:</p>\n"
-"<ul>\n"
-"<li><strong>Maximum Likelihood Method</strong> (using MASS package) : it "
-"should work with all distributions but \"t\" and \"uniform\";</li>\n"
-"<li><strong>Method of Moments</strong> for moment based parameters : it "
-"should work with \"normal\", \"log-normal\", \"Beta\", \"Exponential\", "
-"\"Gamma\", \"Logistic\" and \"Uniform\" distributions;</li>\n"
-"</ul>\n"
-"<p>or entered by user:</p>\n"
-"<ul>\n"
-"<li><strong>Parameter 1:</strong> mean (Normal), meanlog (Log-normal), "
-"shape1 (Beta), location (Cauchy, Logistic), df (Chi-squared, Student), df1 "
-"(F), rate (Exponential), shape (Gamma, Weibull) and min (Uniform);</li>\n"
-"<li><strong>Parameter 2:</strong> sd (normal), sdlog (Log-normal), shape2 "
-"(Beta), scale (Cauchy, Logistic), df2 (F), rate (Gamma, Weibull) and max "
-"(Uniform).</li>\n"
-"</ul>"
-msgstr ""
-"<p>В этом модуле используется <a href = \"https://CRAN.R-project.org/"
-"package=qqplotr\" target=\"_blank\">пакет qqplotr R</a>, созданный "
-"Александром Алмейдой, Адамом Лоем и Хайке Хофманном. Подробную информацию "
-"можно найти в документации пакета на сайте CRAN.</p>\n"
-"<p><strong>Опорная линия:</strong> рисует либо <em>линию идентификации</em> "
-"(y = x), либо часто используемую <em>линию Q-Q</em>, которая пересекает два "
-"квантиля данных (Q<sub>0,25</sub> и Q<sub>0,75</sub>). График P-P "
-"поддерживает только идентификационную линию.</p>\n"
-"<p><strong>Доверительная полоса</strong>. Рисует доверительную полосу вокруг "
-"опорной линии. Пакет qqplotr предоставляет несколько методов расчета "
-"доверительного интервала:</p>\n"
-"<ул>\n"
-"<li><strong><em>Поточечно</em></strong> создает поточечные доверительные "
-"интервалы на основе нормальных доверительных интервалов;</li>\n"
-"<li><strong><em>Bootstrap</em></strong> создает точечные доверительные "
-"интервалы на основе параметрической начальной загрузки;</li>\n"
-"<li><strong><em>Полоса Колмогорова-Смирнова</em></strong> основана на "
-"критерии Колмогорова-Смирнова;</li>\n"
-"<li><strong><em>Tail-Sensitive</em></strong> создает доверительные "
-"интервалы, чувствительные к хвосту, но реализуется только для обычных "
-"графиков Q-Q;</li>\n"
-"<li><strong><em>Равные локальные уровни (ELL)</em></strong> создает "
-"одновременные полосы, используя равные локальные уровни.</li>\n"
-"</ul>\n"
-"<p>Диаграммы P-P поддерживают только методы «ELL» и «Bootstrap».</p>\n"
-"<p><strong>График с устранением тренда:</strong> Объекты <em>удалены</em> в "
-"соответствии с опорной линией. Эта процедура может помочь уменьшить "
-"визуальное искажение, вызванное ортогональными расстояниями от точек до "
-"опорной линии.</p>\n"
-"<p><strong>Значения параметров:</strong> Параметры распределения можно "
-"оценить на основе данных, используя:</p>\n"
-"<ул>\n"
-"<li><strong>Метод максимального правдоподобия</strong> (с использованием "
-"пакета MASS): он должен работать со всеми распределениями, кроме «t» и «"
-"uniform»;</li>\n"
-"<li><strong>Метод моментов</strong> для моментных параметров: он должен "
-"работать с «нормальным», «логарифмически нормальным», «бета», «"
-"экспоненциальным», «гамма», «логистическим» и «равномерным» "
-"распределениями;</li>\n"
-"</ul>\n"
-"<p>или введено пользователем:</p>\n"
-"<ул>\n"
-"<li><strong>Параметр 1:</strong> среднее значение (нормальное), среднее "
-"логарифмическое (логарифмическое нормальное), форма 1 (бета), местоположение "
-"(Коши, логистика), df (хи-квадрат, студент), df1 (F), скорость "
-"(экспоненциальная), форма (гамма, Вейбулла) и минимальная (равномерная);</li>"
-"\n"
-"<li><strong>Параметр 2:</strong> sd (нормальный), sdlog (логарифмически "
-"нормальный), shape2 (бета), масштаб (Коши, логистический), df2 (F), скорость "
-"(гамма, Вейбулла) и максимум (равномерный).</li>\n"
-"</ul>"
-
 #: areachart/options/dateBreak/1day.title
 #: linechart/options/dateBreak/1day.title
 msgid "1 day"
@@ -826,6 +779,7 @@ msgstr "Расширенные параметры"
 #: qqplot/options/titleAlign.title
 #: qqplot/options/subtitleAlign.title
 #: qqplot/options/captionAlign.title
+#: qqplot/options/facetAlign.title
 #: raincloud/options/titleAlign.title
 #: raincloud/options/subtitleAlign.title
 #: raincloud/options/captionAlign.title
@@ -875,6 +829,10 @@ msgid "Ascending"
 msgstr "Восходящий"
 
 #: R/qqplot.b.R
+msgid "At least two observations are required in group {group}."
+msgstr ""
+
+#: R/qqplot.b.R
 msgid "At least two observations are required."
 msgstr "Требуется как минимум два наблюдения."
 
@@ -894,6 +852,7 @@ msgstr "Август"
 #: barchart/options/textColor/auto.title
 #: barchart/options/yAxisRangeType/auto.title
 #: barchart/options/xAxisRangeType/auto.title
+#: barplot/options/lump/auto.title
 #: barplot/options/textColor/auto.title
 #: barplot/options/yAxisRangeType/auto.title
 #: barplot/options/xAxisRangeType/auto.title
@@ -914,6 +873,7 @@ msgstr "Август"
 #: mrfrequencies/options/textColor/auto.title
 #: mrfrequencies/options/yAxisRangeType/auto.title
 #: mrfrequencies/options/xAxisRangeType/auto.title
+#: piechart/options/lump/auto.title
 #: piechart/options/textColor/auto.title
 #: qqplot/options/yAxisRangeType/auto.title
 #: qqplot/options/xAxisRangeType/auto.title
@@ -926,7 +886,7 @@ msgstr "Авто"
 
 #: areachart/ui[2].label
 #: barchart/ui[6].label
-#: barplot/ui[5].label
+#: barplot/ui[6].label
 #: boxplot/ui[4].label
 #: histogram/ui[5].label
 #: likertplot/ui[7].label
@@ -935,7 +895,7 @@ msgstr "Авто"
 #: mosaic/ui[5].label
 #: mrcrosstabs/ui[4].label
 #: mrfrequencies/ui[4].label
-#: qqplot/ui[5].label
+#: qqplot/ui[6].label
 #: raincloud/ui[2].label
 #: scatterplot/ui[4].label
 msgid "Axes"
@@ -1070,6 +1030,7 @@ msgstr "Черный"
 #: lollipop/options/facetStyle/border.title
 #: mosaic/options/facetStyle/border.title
 #: piechart/options/facetStyle/border.title
+#: qqplot/options/facetStyle/border.title
 #: scatterplot/options/facetStyle/border.title
 msgid "Black border"
 msgstr "Черная граница"
@@ -1195,6 +1156,7 @@ msgstr "Блюз"
 #: qqplot/options/titleFontFace/bold.title
 #: qqplot/options/subtitleFontFace/bold.title
 #: qqplot/options/captionFontFace/bold.title
+#: qqplot/options/facetFontFace/bold.title
 #: raincloud/options/titleFontFace/bold.title
 #: raincloud/options/subtitleFontFace/bold.title
 #: raincloud/options/captionFontFace/bold.title
@@ -1260,6 +1222,7 @@ msgstr "Жирный"
 #: qqplot/options/titleFontFace/bold.italic.title
 #: qqplot/options/subtitleFontFace/bold.italic.title
 #: qqplot/options/captionFontFace/bold.italic.title
+#: qqplot/options/facetFontFace/bold.italic.title
 #: raincloud/options/titleFontFace/bold.italic.title
 #: raincloud/options/subtitleFontFace/bold.italic.title
 #: raincloud/options/captionFontFace/bold.italic.title
@@ -1402,7 +1365,7 @@ msgstr "Не возможно очистить текстовые перемен
 
 #: areachart/ui[4][2].label
 #: barchart/ui[8][2].label
-#: barplot/ui[7][2].label
+#: barplot/ui[8][2].label
 #: boxplot/ui[6][2].label
 #: histogram/ui[7][2].label
 #: likertplot/ui[9][2].label
@@ -1411,8 +1374,8 @@ msgstr "Не возможно очистить текстовые перемен
 #: mosaic/ui[7][2].label
 #: mrcrosstabs/ui[6][2].label
 #: mrfrequencies/ui[6][2].label
-#: piechart/ui[6][2].label
-#: qqplot/ui[7][2].label
+#: piechart/ui[7][2].label
+#: qqplot/ui[8][2].label
 #: raincloud/ui[4][2].label
 #: scatterplot/ui[6][2].label
 msgid "Caption"
@@ -1487,6 +1450,7 @@ msgid "Category %"
 msgstr "Категория %"
 
 #: barplot/options/rows.title
+#: barplot/options/lumpRows.title
 #: barplot/ui[0][0].label
 #: mosaic/options/category.title
 #: mosaic/ui[0][0].label
@@ -1606,6 +1570,7 @@ msgstr "Коши"
 #: qqplot/options/titleAlign/0.5.title
 #: qqplot/options/subtitleAlign/0.5.title
 #: qqplot/options/captionAlign/0.5.title
+#: qqplot/options/facetAlign/0.5.title
 #: qqplot/options/xAxisPosition/0.5.title
 #: qqplot/options/yAxisPosition/0.5.title
 #: raincloud/options/titleAlign/0.5.title
@@ -1639,7 +1604,9 @@ msgstr "Круговой"
 msgid "Clockwise"
 msgstr "по часовой стрелке"
 
+#: barplot/options/lumpColor.title
 #: mosaic/options/labelColor.title
+#: piechart/options/lumpColor.title
 msgid "Color"
 msgstr "Цвет"
 
@@ -1707,6 +1674,8 @@ msgstr "Цвета и настройки"
 #: mosaic/options/facetBy/column.title
 #: mosaic/ui[4][0][0][0][0]/facetBy_column.label
 #: piechart/options/facetBy/column.title
+#: qqplot/options/facetBy/column.title
+#: qqplot/ui[5][0][0][0][0]/facetBy_column.label
 #: scatterplot/options/facetBy/column.title
 #: scatterplot/ui[3][0][0][0][0]/facetBy_column.label
 msgid "Column"
@@ -1759,6 +1728,13 @@ msgstr "Столбцы"
 #: mrcrosstabs/ui[2][0][1][1]/xaxis_xcols.label
 msgid "Columns (Groups)"
 msgstr "Столбцы (группы)"
+
+#: barplot/options/lump.title
+#: barplot/ui[4][0][0][0].label
+#: piechart/options/lump.title
+#: piechart/ui[4][0][0][0].label
+msgid "Combine Categories"
+msgstr ""
 
 #: likertplot/ui[3].label
 #: likertplot/results/comp.title
@@ -1959,6 +1935,7 @@ msgstr "Кросс-таблица (% случаев)"
 msgid "Crosstab (% of responses)"
 msgstr "Кросстабуляция (% от ответов)"
 
+#: R/barplot.b.R
 #: R/multcorresp.b.R
 #: barplot/results/frequencies.columns.title
 #: corresp/results/eigenvalues.columns.title
@@ -1989,6 +1966,11 @@ msgstr "Темный 2"
 #: multcorresp/options/obsColor/darkgray.title
 msgid "Dark Gray"
 msgstr "Темно-серый"
+
+#: barplot/options/lumpColor/darkgray.title
+#: piechart/options/lumpColor/darkgray.title
+msgid "Dark gray"
+msgstr ""
 
 #: histogram/options/dashedDensity.title
 msgid "Dashed line"
@@ -2072,6 +2054,7 @@ msgstr "по умолчанию"
 #: lollipop/options/facetStyle/default.title
 #: mosaic/options/facetStyle/default.title
 #: piechart/options/facetStyle/default.title
+#: qqplot/options/facetStyle/default.title
 #: scatterplot/options/facetStyle/default.title
 msgid "Default"
 msgstr "По умолчанию"
@@ -2316,20 +2299,21 @@ msgid "Facet"
 msgstr "Фасет"
 
 #: barchart/ui[5][0][1][0].label
-#: barplot/ui[4][1][0].label
+#: barplot/ui[5][1][0].label
 #: boxplot/ui[3][1][0].label
 #: histogram/ui[4][0][1][0].label
 #: lollipop/ui[4][0][1][0].label
 #: mosaic/ui[4][0][1][0].label
-#: piechart/ui[4][1][0].label
+#: piechart/ui[5][1][0].label
+#: qqplot/ui[5][0][1][0].label
 #: scatterplot/ui[3][0][1][0].label
 msgid "Facet Labels"
 msgstr "Фасетные метки"
 
 #: barchart/ui[5].label
 #: barchart/ui[5][0][0][0].label
-#: barplot/ui[4].label
-#: barplot/ui[4][0][0].label
+#: barplot/ui[5].label
+#: barplot/ui[5][0][0].label
 #: boxplot/options/facetBy.title
 #: boxplot/ui[3].label
 #: boxplot/ui[3][0][0].label
@@ -2341,8 +2325,11 @@ msgstr "Фасетные метки"
 #: mosaic/ui[4].label
 #: mosaic/ui[4][0][0][0].label
 #: piechart/options/facetBy.title
-#: piechart/ui[4].label
-#: piechart/ui[4][0][0].label
+#: piechart/ui[5].label
+#: piechart/ui[5][0][0].label
+#: qqplot/options/facetBy.title
+#: qqplot/ui[5].label
+#: qqplot/ui[5][0][0][0].label
 #: scatterplot/options/facetBy.title
 #: scatterplot/ui[3].label
 #: scatterplot/ui[3][0][0][0].label
@@ -2413,6 +2400,7 @@ msgstr "Заливка"
 #: qqplot/options/titleFontFace.title
 #: qqplot/options/subtitleFontFace.title
 #: qqplot/options/captionFontFace.title
+#: qqplot/options/facetFontFace.title
 #: raincloud/options/titleFontFace.title
 #: raincloud/options/subtitleFontFace.title
 #: raincloud/options/captionFontFace.title
@@ -2465,6 +2453,11 @@ msgstr "Форма (Счет главных)"
 #: R/principal.b.R
 msgid "Form Biplot"
 msgstr "Форма биграфика"
+
+#: qqplot/options/facetFreeScales.title
+#: scatterplot/options/facetFreeScales.title
+msgid "Free scales"
+msgstr ""
 
 #: package/analyses/mrfrequencies.title
 #: package/analyses/mrfrequencies.menuTitle
@@ -2651,6 +2644,7 @@ msgstr "Серый"
 #: lollipop/options/facetStyle/background.title
 #: mosaic/options/facetStyle/background.title
 #: piechart/options/facetStyle/background.title
+#: qqplot/options/facetStyle/background.title
 #: scatterplot/options/facetStyle/background.title
 msgid "Gray background"
 msgstr "Серый фон"
@@ -2768,6 +2762,7 @@ msgstr "Линии сетки"
 #: barchart/options/group.title
 #: barchart/ui[0][2].label
 #: barplot/options/columns.title
+#: barplot/options/lumpColumns.title
 #: barplot/ui[0][1].label
 #: boxplot/options/group.title
 #: boxplot/ui[0][1].label
@@ -3073,6 +3068,7 @@ msgstr "ISO (Г-М-Д)"
 #: qqplot/options/titleFontFace/italic.title
 #: qqplot/options/subtitleFontFace/italic.title
 #: qqplot/options/captionFontFace/italic.title
+#: qqplot/options/facetFontFace/italic.title
 #: raincloud/options/titleFontFace/italic.title
 #: raincloud/options/subtitleFontFace/italic.title
 #: raincloud/options/captionFontFace/italic.title
@@ -3205,6 +3201,7 @@ msgid "Kruskal-Wallis Tests"
 msgstr "Тесты Крускала-Уоллиса"
 
 #: barchart/options/textColor.title
+#: barplot/options/lumpLabel.title
 #: barplot/options/textColor.title
 #: barplot/options/labelFontSize.title
 #: boxplot/options/label.title
@@ -3219,6 +3216,7 @@ msgstr "Тесты Крускала-Уоллиса"
 #: multcorresp/options/labelSize.title
 #: multcorresp/ui[1][2].label
 #: piechart/options/labType/label.title
+#: piechart/options/lumpLabel.title
 #: piechart/options/labSize.title
 #: piechart/options/textColor.title
 #: principal/options/labelVar.title
@@ -3410,6 +3408,7 @@ msgstr "Метки"
 #: qqplot/options/titleAlign/0.title
 #: qqplot/options/subtitleAlign/0.title
 #: qqplot/options/captionAlign/0.title
+#: qqplot/options/facetAlign/0.title
 #: qqplot/options/legendPosition/left.title
 #: qqplot/options/xAxisPosition/0.title
 #: raincloud/options/titleAlign/0.title
@@ -3428,7 +3427,7 @@ msgstr "Слева"
 
 #: areachart/ui[3][0].label
 #: barchart/ui[7][0].label
-#: barplot/ui[6][0].label
+#: barplot/ui[7][0].label
 #: boxplot/ui[5][0].label
 #: histogram/ui[6][0].label
 #: likertplot/ui[8][0].label
@@ -3437,10 +3436,10 @@ msgstr "Слева"
 #: mosaic/ui[6][0].label
 #: mrcrosstabs/ui[5][0].label
 #: multcorresp/ui[8][0].label
-#: piechart/ui[5].label
-#: piechart/ui[5][0].label
+#: piechart/ui[6].label
+#: piechart/ui[6][0].label
 #: principal/ui[6][0].label
-#: qqplot/ui[6][0].label
+#: qqplot/ui[7][0].label
 #: raincloud/ui[3][0].label
 #: scatterplot/ui[5][0].label
 msgid "Legend"
@@ -3448,7 +3447,7 @@ msgstr "Легенда"
 
 #: areachart/ui[3].label
 #: barchart/ui[7].label
-#: barplot/ui[6].label
+#: barplot/ui[7].label
 #: boxplot/ui[5].label
 #: histogram/ui[6].label
 #: linechart/ui[3].label
@@ -3457,7 +3456,7 @@ msgstr "Легенда"
 #: mrcrosstabs/ui[5].label
 #: multcorresp/ui[8].label
 #: principal/ui[6].label
-#: qqplot/ui[6].label
+#: qqplot/ui[7].label
 #: raincloud/ui[3].label
 #: scatterplot/ui[5].label
 msgid "Legend & Axis Titles"
@@ -3514,6 +3513,11 @@ msgstr "Светло-коричневый"
 #: principal/options/obsColor/#F2F2F2.title
 msgid "Light Gray"
 msgstr "Светло-серый"
+
+#: barplot/options/lumpColor/lightgray.title
+#: piechart/options/lumpColor/lightgray.title
+msgid "Light gray"
+msgstr ""
 
 #: histogram/options/fillColor/#CCEBC5.title
 #: lollipop/options/dotColor/#CCEBC5.title
@@ -3830,6 +3834,7 @@ msgctxt "menu"
 msgid "October"
 msgstr "Октябрь"
 
+#: barplot/ui[4][0][0][1].label
 #: likertplot/options/adjustMethod.title
 #: multcorresp/options/method.title
 #: multcorresp/ui[4][0].label
@@ -4012,6 +4017,7 @@ msgstr "Вращение не используется."
 #: mrfrequencies/ui[1][1][0]/order_none.label
 #: piechart/options/order/none.title
 #: piechart/options/labels/none.title
+#: piechart/options/lump/none.title
 #: piechart/options/borderColor/none.title
 #: principal/options/rotation/none.title
 #: scatterplot/options/singleColor/none.title
@@ -4073,6 +4079,7 @@ msgstr "Отсутствует"
 #: qqplot/options/titleFontFace/plain.title
 #: qqplot/options/subtitleFontFace/plain.title
 #: qqplot/options/captionFontFace/plain.title
+#: qqplot/options/facetFontFace/plain.title
 #: raincloud/options/titleFontFace/plain.title
 #: raincloud/options/subtitleFontFace/plain.title
 #: raincloud/options/captionFontFace/plain.title
@@ -4238,6 +4245,10 @@ msgstr "Октябрь 35"
 msgid "Offset"
 msgstr "Компенсировать"
 
+#: qqplot/options/plotPerGroup.title
+msgid "One plot per group"
+msgstr ""
+
 #: areachart/options/mode/oneVariable.title
 msgid "One variable"
 msgstr "Одна переменная"
@@ -4353,6 +4364,16 @@ msgstr "Апельсины"
 msgid "Original Eigenvalues"
 msgstr "Исходные собственные значения"
 
+#: R/barplot.b.R
+#: R/piechart.b.R
+msgid "Other"
+msgstr ""
+
+#: barplot/ui[4][0][1][0].label
+#: piechart/ui[4][0][1][0].label
+msgid "Other Category"
+msgstr ""
+
 #: areachart/ui[1][0][1].label
 msgid "Other Options"
 msgstr "Другие варианты"
@@ -4427,6 +4448,7 @@ msgstr "Попарные сравнения"
 
 #: areachart/options/colorPalette.title
 #: barchart/options/colorPalette.title
+#: barplot/options/lumpColor/palette.title
 #: barplot/options/colorPalette.title
 #: boxplot/options/colorPalette.title
 #: likertplot/options/plotColor.title
@@ -4435,6 +4457,7 @@ msgstr "Попарные сравнения"
 #: mrcrosstabs/options/colorPalette.title
 #: mrfrequencies/options/colorPalette.title
 #: multcorresp/options/colorPalette.title
+#: piechart/options/lumpColor/palette.title
 #: piechart/options/colorPalette.title
 #: principal/options/colorPalette.title
 #: qqplot/options/colorPalette.title
@@ -4472,6 +4495,10 @@ msgstr "Значения параметров"
 #: qqplot/ui[3][0][1]/paramMethod_paraValue.label
 msgid "Parameter values"
 msgstr "Значения параметров"
+
+#: barplot/options/pareto.title
+msgid "Pareto curve"
+msgstr ""
 
 #: principal/options/rotation/parsimax.title
 msgid "Parsimax"
@@ -4631,7 +4658,7 @@ msgstr "Параметры графика"
 
 #: areachart/ui[4].label
 #: barchart/ui[8].label
-#: barplot/ui[7].label
+#: barplot/ui[8].label
 #: boxplot/ui[6].label
 #: histogram/ui[7].label
 #: likertplot/ui[9].label
@@ -4640,8 +4667,8 @@ msgstr "Параметры графика"
 #: mosaic/ui[7].label
 #: mrcrosstabs/ui[6].label
 #: mrfrequencies/ui[6].label
-#: piechart/ui[6].label
-#: qqplot/ui[7].label
+#: piechart/ui[7].label
+#: qqplot/ui[8].label
 #: raincloud/ui[4].label
 #: scatterplot/ui[6].label
 msgid "Plot Titles"
@@ -4779,6 +4806,11 @@ msgstr "Главные координаты"
 #: R/corresp.b.R
 msgid "Principal normalization"
 msgstr "Главная нормализация"
+
+#: barplot/options/lump/prop.title
+#: piechart/options/lump/prop.title
+msgid "Proportion less than"
+msgstr ""
 
 #: multcorresp/options/propPoint.title
 msgid "Proportional point size"
@@ -4929,8 +4961,8 @@ msgstr "График дождевых облаков"
 #: areachart/ui[2][0][1][1].label
 #: barchart/ui[6][0][0][1].label
 #: barchart/ui[6][0][1][1].label
-#: barplot/ui[5][0][0][1].label
-#: barplot/ui[5][0][1][1].label
+#: barplot/ui[6][0][0][1].label
+#: barplot/ui[6][0][1][1].label
 #: boxplot/ui[4][0][0][1].label
 #: boxplot/ui[4][0][1][1].label
 #: histogram/ui[5][0][0][1].label
@@ -4943,8 +4975,8 @@ msgstr "График дождевых облаков"
 #: mrcrosstabs/ui[4][0][1][1].label
 #: mrfrequencies/ui[4][0][0][1].label
 #: mrfrequencies/ui[4][0][1][1].label
-#: qqplot/ui[5][0][0][1].label
-#: qqplot/ui[5][0][1][1].label
+#: qqplot/ui[6][0][0][1].label
+#: qqplot/ui[6][0][1][1].label
 #: raincloud/ui[2][0][0][1].label
 #: raincloud/ui[2][0][1][1].label
 #: scatterplot/ui[4][0][0][1].label
@@ -5194,6 +5226,7 @@ msgstr "Обратить порядок стека"
 #: qqplot/options/titleAlign/1.title
 #: qqplot/options/subtitleAlign/1.title
 #: qqplot/options/captionAlign/1.title
+#: qqplot/options/facetAlign/1.title
 #: qqplot/options/legendPosition/right.title
 #: qqplot/options/xAxisPosition/1.title
 #: raincloud/options/titleAlign/1.title
@@ -5233,6 +5266,8 @@ msgstr "Вращение"
 #: mosaic/options/facetBy/row.title
 #: mosaic/ui[4][0][0][0][0]/facetBy_row.label
 #: piechart/options/facetBy/row.title
+#: qqplot/options/facetBy/row.title
+#: qqplot/ui[5][0][0][0][0]/facetBy_row.label
 #: scatterplot/options/facetBy/row.title
 #: scatterplot/ui[3][0][0][0][0]/facetBy_row.label
 msgid "Row"
@@ -5544,6 +5579,7 @@ msgstr "Единственное значение"
 #: principal/options/legendFontSize.title
 #: principal/options/xAxisFontSize.title
 #: principal/options/yAxisFontSize.title
+#: qqplot/options/facetFontSize.title
 #: qqplot/options/legendFontSize.title
 #: qqplot/options/xAxisFontSize.title
 #: qqplot/options/yAxisFontSize.title
@@ -5561,6 +5597,11 @@ msgstr "Размер"
 #: principal/ui[5].label
 msgid "Sizes & Colors"
 msgstr "Размеры и цвета"
+
+#: barplot/ui[4].label
+#: piechart/ui[4].label
+msgid "Small Categories"
+msgstr ""
 
 #: scatterplot/options/lineMethod/loess.title
 msgid "Smooth"
@@ -5726,13 +5767,14 @@ msgstr "Студент"
 #: lollipop/options/facetStyle.title
 #: mosaic/options/facetStyle.title
 #: piechart/options/facetStyle.title
+#: qqplot/options/facetStyle.title
 #: scatterplot/options/facetStyle.title
 msgid "Style"
 msgstr "Стиль"
 
 #: areachart/ui[4][1].label
 #: barchart/ui[8][1].label
-#: barplot/ui[7][1].label
+#: barplot/ui[8][1].label
 #: boxplot/ui[6][1].label
 #: histogram/ui[7][1].label
 #: likertplot/ui[9][1].label
@@ -5741,8 +5783,8 @@ msgstr "Стиль"
 #: mosaic/ui[7][1].label
 #: mrcrosstabs/ui[6][1].label
 #: mrfrequencies/ui[6][1].label
-#: piechart/ui[6][1].label
-#: qqplot/ui[7][1].label
+#: piechart/ui[7][1].label
+#: qqplot/ui[8][1].label
 #: raincloud/ui[4][1].label
 #: scatterplot/ui[6][1].label
 msgid "Subtitle"
@@ -5854,6 +5896,10 @@ msgstr "Таблицы"
 msgid "Tail-Sensitive (Normal)"
 msgstr "Чувствительный к хвосту (нормальный)"
 
+#: R/qqplot.b.R
+msgid "Tail-sensitive confidence bands are only valid for the Normal distribution."
+msgstr ""
+
 #: likertplot/ui[3][0][0][0].label
 msgid "Tests"
 msgstr "Тесты"
@@ -5915,6 +5961,10 @@ msgid ""
 msgstr ""
 "Единственное значение для измерения {n} близко к нулю. Сюжеты могут быть "
 "неточными."
+
+#: R/qqplot.b.R
+msgid "The variance of the variable is equal to zero in group {group}."
+msgstr ""
 
 #: R/qqplot.b.R
 msgid "The variance of the variable is equal to zero."
@@ -6138,7 +6188,7 @@ msgstr "Временной ряд"
 
 #: areachart/ui[4][0].label
 #: barchart/ui[8][0].label
-#: barplot/ui[7][0].label
+#: barplot/ui[8][0].label
 #: boxplot/ui[6][0].label
 #: histogram/ui[7][0].label
 #: likertplot/ui[9][0].label
@@ -6147,8 +6197,8 @@ msgstr "Временной ряд"
 #: mosaic/ui[7][0].label
 #: mrcrosstabs/ui[6][0].label
 #: mrfrequencies/ui[6][0].label
-#: piechart/ui[6][0].label
-#: qqplot/ui[7][0].label
+#: piechart/ui[7][0].label
+#: qqplot/ui[8][0].label
 #: raincloud/ui[4][0].label
 #: scatterplot/ui[6][0].label
 msgid "Title"
@@ -6255,6 +6305,12 @@ msgid "Unable to compute the χ2 statistic."
 msgstr "Невозможно вычислить статистику χ2."
 
 #: R/qqplot.b.R
+msgid ""
+"Unable to estimate the distribution parameters of group {group} using "
+"{method} method."
+msgstr ""
+
+#: R/qqplot.b.R
 msgid "Unable to estimate the distribution parameters using {method} method."
 msgstr "Невозможно оценить параметры распределения методом {method}."
 
@@ -6321,6 +6377,10 @@ msgstr "Метки значений"
 #: mrcrosstabs/ui[1][1][0].label
 msgid "Values"
 msgstr "Значения"
+
+#: R/qqplot.b.R
+msgid "Values standardized within each group"
+msgstr ""
 
 #: areachart/options/var.title
 #: areachart/ui/mode/oneVariable[0][0][1].label
@@ -6585,8 +6645,8 @@ msgstr "Неправильные значения параметров."
 #: barchart/ui[0][1].label
 #: barchart/ui[6][0][0][0].label
 #: barchart/ui[7][1].label
-#: barplot/ui[5][0][0][0].label
-#: barplot/ui[6][1].label
+#: barplot/ui[6][0][0][0].label
+#: barplot/ui[7][1].label
 #: boxplot/ui[4][0][0][0].label
 #: boxplot/ui[5][1].label
 #: corresp/options/xaxis.title
@@ -6614,8 +6674,8 @@ msgstr "Неправильные значения параметров."
 #: multcorresp/ui[8][1].label
 #: principal/options/xaxis.title
 #: principal/ui[6][1].label
-#: qqplot/ui[5][0][0][0].label
-#: qqplot/ui[6][1].label
+#: qqplot/ui[6][0][0][0].label
+#: qqplot/ui[7][1].label
 #: raincloud/ui[2][0][0][0].label
 #: raincloud/ui[3][1].label
 #: scatterplot/options/xaxis.title
@@ -6665,8 +6725,8 @@ msgstr "Диапазон оси X"
 #: barchart/ui[7][2].label
 #: barplot/options/yaxis.title
 #: barplot/ui[1][1][0].label
-#: barplot/ui[5][0][1][0].label
-#: barplot/ui[6][2].label
+#: barplot/ui[6][0][1][0].label
+#: barplot/ui[7][2].label
 #: boxplot/ui[4][0][1][0].label
 #: boxplot/ui[5][2].label
 #: corresp/options/yaxis.title
@@ -6694,8 +6754,8 @@ msgstr "Диапазон оси X"
 #: multcorresp/ui[8][2].label
 #: principal/options/yaxis.title
 #: principal/ui[6][2].label
-#: qqplot/ui[5][0][1][0].label
-#: qqplot/ui[6][2].label
+#: qqplot/ui[6][0][1][0].label
+#: qqplot/ui[7][2].label
 #: raincloud/ui[2][0][1][0].label
 #: raincloud/ui[3][2].label
 #: scatterplot/options/yaxis.title
