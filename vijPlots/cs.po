@@ -1,16 +1,16 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-10-15 03:51+0000\n"
+"PO-Revision-Date: 2026-12-16 04:51+0000\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"Last-Translator: Cyril Janda <cy.janda@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Michal Várady <majkl82@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/jamovi/module-"
 "vijplots/cs/>\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: R/areachart.b.R
 #: R/barchart.b.R
@@ -38,7 +38,7 @@ msgstr ""
 
 #: R/utils.R
 msgid "(Missing)"
-msgstr ""
+msgstr "(Chybějící)"
 
 #: R/qqplot.b.R
 msgid "{distrib} distribution requires positive (>0) data."
@@ -195,6 +195,35 @@ msgid ""
 "possible.</p>\n"
 "<p>A sample file is included at Open > Data Library > vijPlots > Likert</p>"
 msgstr ""
+"<h3>Data a řazení</h3>\n"
+"<ul>\n"
+"<li>Likertovy proměnné musí mít ordinální typ měření. (Funguje také spojitý "
+"typ měření s celočíselným datovým typem.)</li>\n"
+"<li>Pokud chcete počítat průměr, medián nebo směrodatnou odchylku či "
+"používat srovnávací testy, musí mít celočíselný datový typ.</li>\n"
+"<li><strong>Uspořádat úrovně:</strong> je-li volba zaškrtnuta, program se "
+"pokusí upravit pořadí popisků v tabulce a grafu (pokud některým proměnným "
+"chybějí některé úrovně).</li>\n"
+"<li><strong>Převést proměnné na celá čísla:</strong> je-li volba zaškrtnuta, "
+"popisky úrovní se ignorují a použijí se pouze celočíselné hodnoty.</li>\n"
+"<li><strong>Seřadit proměnné:</strong> řadí Likertovy proměnné podle podílu "
+"odpovědí v horní polovině škály (prostřední úroveň se nezapočítává).</li>\n"
+"</ul>\n"
+"<h3>Srovnávací testy</h3>\n"
+"<p>Při použití skupinové proměnné je k dispozici několik testů:</p>\n"
+"<ul>\n"
+"<li><strong>Mann-Whitney U:</strong> porovnání dvou skupin</li>\n"
+"<li><strong>Kruskal-Wallis:</strong> porovnání n skupin</li>\n"
+"<li><strong>Post hoc testy:</strong> Dunnovy, Conoverovy a Dwassovy-Steelovy-"
+"Critchlowovy-Flignerovy (DSCF) testy párových porovnání.</li>\n"
+"</ul>\n"
+"<p>Hodnoty p lze upravit <strong>v rámci skupin</strong> (pro každou "
+"proměnnou) u post hoc testů nebo <strong>celkově</strong> (v rámci skupin i "
+"proměnných) u testů Mann-Whitney U, Kruskal-Wallis a post hoc testů. Hodnoty "
+"p testu DSCF jsou již upraveny (v rámci skupin); další úprava není možná.</p>"
+"\n"
+"<p>Ukázkový soubor je dostupný v nabídce Otevřít > Knihovna dat > vijPlots > "
+"Likert</p>"
 
 #: package.description
 msgid ""
@@ -505,6 +534,51 @@ msgid ""
 "(Uniform).</li>\n"
 "</ul>"
 msgstr ""
+"<p>Tento modul používá <a href = \"https://CRAN.R-project.org/"
+"package=qqplotr\" target=\"_blank\">balíček R qqplotr</a>, jehož autory jsou "
+"Alexandre Almeida, Adam Loy a Heike Hofmann. Podrobné informace jsou "
+"dostupné v dokumentaci balíčku na stránkách CRAN.</p>\n"
+"<p><strong>Referenční čára:</strong> Vykreslí buď <em>přímku identity</em> "
+"(y = x), nebo běžně používanou <em>Q-Q přímku</em>, která prochází dvěma "
+"kvantily dat (Q<sub>0.25</sub> a Q<sub>0.75</sub>). P-P graf podporuje pouze "
+"přímku identity.</p>\n"
+"<p><strong>Pásmo spolehlivosti:</strong> Vykreslí pásmo spolehlivosti kolem "
+"referenční čáry. Balíček qqplotr nabízí několik metod jeho výpočtu:</p>\n"
+"<ul>\n"
+"<li><strong><em>Bodové</em></strong> vytváří bodová pásma spolehlivosti "
+"založená na intervalech spolehlivosti normálního rozdělení;</li>\n"
+"<li><strong><em>Bootstrap</em></strong> vytváří bodová pásma spolehlivosti "
+"pomocí parametrického bootstrapu;</li>\n"
+"<li>pásmo <strong><em>Kolmogorov-Smirnov</em></strong> je založeno na "
+"Kolmogorovově-Smirnovově testu;</li>\n"
+"<li><strong><em>Citlivé na chvosty</em></strong> vytváří pásma spolehlivosti "
+"citlivá na chvosty, ale je implementováno pouze pro normální Q-Q grafy;</li>"
+"\n"
+"<li><strong><em>Stejné lokální hladiny (ELL)</em></strong> vytváří "
+"simultánní pásma pomocí stejných lokálních hladin.</li>\n"
+"</ul>\n"
+"<p>P-P grafy podporují pouze metody „ELL“ a „Bootstrap“.</p>\n"
+"<p><strong>Graf bez trendu:</strong> Prvky se <em>zbaví trendu</em> vzhledem "
+"k referenční čáře. Tento postup může pomoci omezit vizuální zkreslení "
+"způsobené kolmými vzdálenostmi bodů od referenční čáry.</p>\n"
+"<p><strong>Hodnoty parametrů:</strong> Parametry rozdělení lze odhadnout z "
+"dat pomocí:</p>\n"
+"<ul>\n"
+"<li><strong>Metody maximální věrohodnosti</strong> (s použitím balíčku MASS)"
+": měla by fungovat pro všechna rozdělení kromě „t“ a „uniform“;</li>\n"
+"<li><strong>Metody momentů</strong> pro parametry založené na momentech: "
+"měla by fungovat pro rozdělení „normal“, „log-normal“, „Beta“, „Exponential"
+"“, „Gamma“, „Logistic“ a „Uniform“;</li>\n"
+"</ul>\n"
+"<p>nebo je může zadat uživatel:</p>\n"
+"<ul>\n"
+"<li><strong>Parametr 1:</strong> mean (Normal), meanlog (Log-normal), shape1 "
+"(Beta), location (Cauchy, Logistic), df (Chi-squared, Student), df1 (F), "
+"rate (Exponential), shape (Gamma, Weibull) a min (Uniform);</li>\n"
+"<li><strong>Parametr 2:</strong> sd (normal), sdlog (Log-normal), shape2 "
+"(Beta), scale (Cauchy, Logistic), df2 (F), rate (Gamma, Weibull) a max "
+"(Uniform).</li>\n"
+"</ul>"
 
 #: areachart/options/dateBreak/1day.title
 #: linechart/options/dateBreak/1day.title
@@ -528,7 +602,7 @@ msgstr "1 rok"
 
 #: boxplot/options/whiskers/tukey.title
 msgid "1.5 × IQR (Tukey)"
-msgstr ""
+msgstr "1,5 × IQR (Tukey)"
 
 #: areachart/options/dateBreak/10year.title
 #: linechart/options/dateBreak/10year.title
@@ -602,7 +676,7 @@ msgstr "25 let"
 
 #: boxplot/options/whiskers/tukey3.title
 msgid "3 × IQR"
-msgstr ""
+msgstr "3 × IQR"
 
 #: areachart/options/dateBreak/3month.title
 #: linechart/options/dateBreak/3month.title
@@ -755,7 +829,7 @@ msgstr "Vždy zobrazit legendu skupin"
 
 #: piechart/options/alwaysShowLegend.title
 msgid "Always show legend"
-msgstr ""
+msgstr "Vždy zobrazit legendu"
 
 #: R/areachart.b.R
 #: R/linechart.b.R
@@ -785,7 +859,7 @@ msgstr "Vzestupně"
 
 #: R/qqplot.b.R
 msgid "At least two observations are required."
-msgstr ""
+msgstr "Jsou vyžadována alespoň dvě pozorování."
 
 #: R/areachart.b.R
 #: R/linechart.b.R
@@ -1301,7 +1375,7 @@ msgstr "Textové proměnné nelze převést na celá čísla"
 
 #: R/likertplot.b.R
 msgid "Cannot tidy up levels: the same label is used for different values."
-msgstr ""
+msgstr "Úrovně nelze uspořádat: stejný popisek se používá pro různé hodnoty."
 
 #: R/likertplot.b.R
 msgid "Cannot tidy up text variables"
@@ -1540,7 +1614,7 @@ msgstr "Chí-kvadrát"
 
 #: barchart/options/pointShape/circle.title
 msgid "Circle"
-msgstr ""
+msgstr "Kruh"
 
 #: piechart/options/clockwise.title
 msgid "Clockwise"
@@ -2149,7 +2223,7 @@ msgstr "Equamax"
 
 #: barchart/options/errorBarColor.title
 msgid "Error bar"
-msgstr ""
+msgstr "Chybová úsečka"
 
 #: package/analyses/barchart.title
 #: package/analyses/barchart.menuTitle
@@ -2170,7 +2244,7 @@ msgstr "Chybové úsečky"
 
 #: barchart/ui[3].label
 msgid "Error Bars & Observations"
-msgstr ""
+msgstr "Chybové úsečky a pozorování"
 
 #: qqplot/options/paramMethod/paraEstimate.title
 #: qqplot/ui[3][0][0]/paramMethod_paraEstimate.label
@@ -2668,7 +2742,7 @@ msgstr "Šedé"
 #: scatterplot/options/xGridLines.title
 #: scatterplot/options/yGridLines.title
 msgid "Grid lines"
-msgstr ""
+msgstr "Čáry mřížky"
 
 #: areachart/options/group.title
 #: areachart/ui/mode/oneVariable[0][0][2].label
@@ -2715,11 +2789,11 @@ msgstr "Skupina + procento"
 
 #: likertplot/results/comp/pwTable.columns.title
 msgid "Group 1"
-msgstr ""
+msgstr "Skupina 1"
 
 #: likertplot/results/comp/pwTable.columns.title
 msgid "Group 2"
-msgstr ""
+msgstr "Skupina 2"
 
 #: likertplot/options/groupBy.title
 #: likertplot/ui[1][1][0].label
@@ -2775,7 +2849,7 @@ msgstr "skrytý"
 #: likertplot/options/hideLabelsBelow.title
 #: mrcrosstabs/options/hideLabelsBelow.title
 msgid "Hide % below 5%"
-msgstr ""
+msgstr "Skrýt procenta pod 5 %"
 
 #: mosaic/options/hideAxes.title
 msgid "Hide axes"
@@ -2806,11 +2880,11 @@ msgstr "Skrýt osy"
 #: scatterplot/options/xHideAxis.title
 #: scatterplot/options/yHideAxis.title
 msgid "Hide axis"
-msgstr ""
+msgstr "Skrýt osu"
 
 #: piechart/options/hideLabelsBelow.title
 msgid "Hide labels below 5%"
-msgstr ""
+msgstr "Skrýt popisky pod 5 %"
 
 #: package/analyses/histogram.title
 #: package/analyses/histogram.menuTitle
@@ -3798,7 +3872,7 @@ msgstr "Min / Max"
 
 #: boxplot/options/whiskers/minmax.title
 msgid "Min–max"
-msgstr ""
+msgstr "Min–max"
 
 #: principal/options/rotation/entropy.title
 msgid "Minimum entropy"
@@ -3811,7 +3885,7 @@ msgstr "Minimum {var}"
 
 #: R/utilsData.R
 msgid "Missing values: {n}"
-msgstr ""
+msgstr "Chybějící hodnoty: {n}"
 
 #: package/analyses/mosaic.title
 #: package/analyses/mosaic.menuTitle
@@ -4160,7 +4234,7 @@ msgstr "Neprůhlednost"
 
 #: barchart/options/pointShape/opencircle.title
 msgid "Open circle"
-msgstr ""
+msgstr "Prázdný kruh"
 
 #: mrcrosstabs/options/optionname.title
 #: mrfrequencies/options/optionname.title
@@ -5009,7 +5083,7 @@ msgstr "Obrátit uspořádání"
 
 #: likertplot/options/reverseLikert.title
 msgid "Reverse level order"
-msgstr ""
+msgstr "Obrátit pořadí úrovní"
 
 #: barchart/options/reverseStack.title
 #: barplot/options/reverseStack.title
@@ -5342,7 +5416,7 @@ msgstr "Několik proměnných"
 
 #: barchart/options/pointShape.title
 msgid "Shape"
-msgstr ""
+msgstr "Tvar"
 
 #: scatterplot/options/groupShapes.title
 msgid "Shape by group"
@@ -5379,7 +5453,7 @@ msgstr "Zobrazit normální křivku"
 
 #: barchart/options/showPoints.title
 msgid "Show observations"
-msgstr ""
+msgstr "Zobrazit pozorování"
 
 #: linechart/options/showPoint.title
 msgid "Show points"
@@ -5487,7 +5561,7 @@ msgstr "V kontingenční tabulce chybějí některé hodnoty."
 #: likertplot/options/sorting.title
 #: likertplot/ui[4][0][1][0].label
 msgid "Sort Variables"
-msgstr ""
+msgstr "Seřadit proměnné"
 
 #: barchart/options/order.title
 #: barchart/ui[1][2][0].label
@@ -5530,7 +5604,7 @@ msgstr "Spectral"
 
 #: barchart/options/pointShape/square.title
 msgid "Square"
-msgstr ""
+msgstr "Čtverec"
 
 #: principal/results/summaryTable.columns.title
 msgid "SS Loadings"
@@ -6210,7 +6284,7 @@ msgstr "Popisky hodnot"
 #: mrcrosstabs/options/showLabels.title
 #: mrfrequencies/options/showLabels.title
 msgid "Value labels"
-msgstr ""
+msgstr "Popisky hodnot"
 
 #: R/areachart.b.R
 #: R/linechart.b.R
@@ -6432,7 +6506,7 @@ msgstr "Weibullovo"
 
 #: boxplot/options/whiskers.title
 msgid "Whiskers"
-msgstr ""
+msgstr "Vousy"
 
 #: barchart/options/borderColor/white.title
 #: barchart/options/textColor/white.title
