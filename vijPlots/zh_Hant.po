@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-12-16 04:51+0000\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
 "Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/jamovi/module-vijplots/zh_Hant/>\n"
@@ -293,6 +293,49 @@ msgid ""
 "parameters estimated within each group; parameter values entered by the user "
 "are common to all groups.</p>"
 msgstr ""
+"<p>點、參考線與信賴帶係以 Alexandre Almeida、Adam Loy 與 Heike Hofmann 所開發"
+"之 <a href = \"https://CRAN.R-project.org/package=qqplotr\" "
+"target=\"_blank\">qqplotr R 套件</a>中的方法計算，ELL 帶則使用 <a href = "
+"\"https://CRAN.R-project.org/package=qqconf\" target=\"_blank\">qqconf R 套"
+"件</a>計算。深入資訊可於 CRAN 網站上這些套件的說明文件中找到。</p>\n"
+"<p><strong>參考線：</strong>繪製<em>恆等線</em>（y = x）或常用的 <em>Q-Q 線</"
+"em>，後者截取兩個資料分位數（Q<sub>0.25</sub> 與 Q<sub>0.75</sub>）。P-P 圖僅"
+"支援恆等線。</p>\n"
+"<p><strong>信賴帶：</strong>在參考線周圍繪製信賴帶。計算信賴帶的方法有以下數"
+"種：</p>\n"
+"<ul>\n"
+"<li><strong><em>逐點法（Pointwise）</em></strong>根據常態信賴區間建構逐點信賴"
+"帶；</li>\n"
+"<li><strong><em>拔靴法（Bootstrap）</em></strong>根據參數拔靴法建立逐點信賴帶"
+"；</li>\n"
+"<li><strong><em>Kolmogorov-Smirnov 法</em></strong>根據 Kolmogorov-Smirnov 檢"
+"定建構信賴帶；</li>\n"
+"<li><strong><em>尾部敏感法（Tail-Sensitive）</em></strong>建構尾部敏感信賴帶"
+"，但僅適用於常態 Q-Q 圖；</li>\n"
+"<li><strong><em>等局部水準法（Equal Local Levels, ELL）</em></strong>使用等局"
+"部水準建構同時信賴帶。</li>\n"
+"</ul>\n"
+"<p>P-P 圖僅支援「ELL」與「Bootstrap」方法。</p>\n"
+"<p><strong>去趨勢圖（Detrended plot）：</strong>物件依參考線進行<em>去趨勢</"
+"em>處理。此程序可能有助於降低因點至參考線之正交距離所造成的視覺偏差。</p>\n"
+"<p><strong>參數值：</strong>分配參數可由資料估計，方法如下：</p>\n"
+"<ul>\n"
+"<li><strong>最大概似法</strong>（使用 MASS 套件；均勻分配使用最小值與最大值）"
+"：應適用於所有分配，但 t 分配除外；</li>\n"
+"<li><strong>動差法</strong>用於基于動差的參數：應適用於常態、對數常態、Beta、"
+"指數、Gamma、Logistic 與均勻分配；</li>\n"
+"</ul>\n"
+"<p>或由使用者輸入：</p>\n"
+"<ul>\n"
+"<li><strong>參數 1：</strong>mean（常態）、meanlog（對數常態）、shape1（Beta"
+"）、location（Cauchy、Logistic）、df（卡方、Student）、df1（F）、rate（指數）"
+"、shape（Gamma、Weibull）與 min（均勻）；</li>\n"
+"<li><strong>參數 2：</strong>sd（常態）、sdlog（對數常態）、shape2（Beta）、"
+"scale（Cauchy、Logistic）、df2（F）、rate（Gamma）、scale（Weibull）與 max（"
+"均勻）。</li>\n"
+"</ul>\n"
+"<p><strong>分組變數：</strong>資料在各組內進行標準化並估計參數；使用者輸入的"
+"參數值為所有組所共用。</p>"
 
 #: R/corresp.b.R
 msgid ""
@@ -782,7 +825,7 @@ msgstr "遞增"
 
 #: R/qqplot.b.R
 msgid "At least two observations are required in group {group}."
-msgstr ""
+msgstr "組 {group} 中至少需要兩筆觀測值。"
 
 #: R/qqplot.b.R
 msgid "At least two observations are required."
@@ -1684,7 +1727,7 @@ msgstr "直行 (組別)"
 #: piechart/options/lump.title
 #: piechart/ui[4][0][0][0].label
 msgid "Combine Categories"
-msgstr ""
+msgstr "合併類別"
 
 #: likertplot/ui[3].label
 #: likertplot/results/comp.title
@@ -1920,7 +1963,7 @@ msgstr "深灰色"
 #: barplot/options/lumpColor/darkgray.title
 #: piechart/options/lumpColor/darkgray.title
 msgid "Dark gray"
-msgstr ""
+msgstr "深灰色"
 
 #: histogram/options/dashedDensity.title
 msgid "Dashed line"
@@ -2407,7 +2450,7 @@ msgstr "型態雙標圖"
 #: qqplot/options/facetFreeScales.title
 #: scatterplot/options/facetFreeScales.title
 msgid "Free scales"
-msgstr ""
+msgstr "自由刻度"
 
 #: package/analyses/mrfrequencies.title
 #: package/analyses/mrfrequencies.menuTitle
@@ -3467,7 +3510,7 @@ msgstr "淺灰色"
 #: barplot/options/lumpColor/lightgray.title
 #: piechart/options/lumpColor/lightgray.title
 msgid "Light gray"
-msgstr ""
+msgstr "淺灰色"
 
 #: histogram/options/fillColor/#CCEBC5.title
 #: lollipop/options/dotColor/#CCEBC5.title
@@ -4194,7 +4237,7 @@ msgstr "偏移量"
 
 #: qqplot/options/plotPerGroup.title
 msgid "One plot per group"
-msgstr ""
+msgstr "每組一張圖"
 
 #: areachart/options/mode/oneVariable.title
 msgid "One variable"
@@ -4314,12 +4357,12 @@ msgstr "原始特徵值"
 #: R/barplot.b.R
 #: R/piechart.b.R
 msgid "Other"
-msgstr ""
+msgstr "其他"
 
 #: barplot/ui[4][0][1][0].label
 #: piechart/ui[4][0][1][0].label
 msgid "Other Category"
-msgstr ""
+msgstr "其他類別"
 
 #: areachart/ui[1][0][1].label
 msgid "Other Options"
@@ -4445,7 +4488,7 @@ msgstr "參數值"
 
 #: barplot/options/pareto.title
 msgid "Pareto curve"
-msgstr ""
+msgstr "Pareto 曲線"
 
 #: principal/options/rotation/parsimax.title
 msgid "Parsimax"
@@ -4755,7 +4798,7 @@ msgstr "主標準化"
 #: barplot/options/lump/prop.title
 #: piechart/options/lump/prop.title
 msgid "Proportion less than"
-msgstr ""
+msgstr "比例小於"
 
 #: multcorresp/options/propPoint.title
 msgid "Proportional point size"
@@ -5544,7 +5587,7 @@ msgstr "大小與顏色"
 #: barplot/ui[4].label
 #: piechart/ui[4].label
 msgid "Small Categories"
-msgstr ""
+msgstr "小類別"
 
 #: scatterplot/options/lineMethod/loess.title
 msgid "Smooth"
@@ -5839,7 +5882,7 @@ msgstr "尾部敏感 (常態)"
 
 #: R/qqplot.b.R
 msgid "Tail-sensitive confidence bands are only valid for the Normal distribution."
-msgstr ""
+msgstr "尾部敏感信賴帶僅適用於常態分配。"
 
 #: likertplot/ui[3][0][0][0].label
 msgid "Tests"
@@ -5901,7 +5944,7 @@ msgstr "維度 {n} 的奇異值接近零。圖形可能不準確。"
 
 #: R/qqplot.b.R
 msgid "The variance of the variable is equal to zero in group {group}."
-msgstr ""
+msgstr "組 {group} 中變數的變異數等於零。"
 
 #: R/qqplot.b.R
 msgid "The variance of the variable is equal to zero."
@@ -6241,7 +6284,7 @@ msgstr "無法計算卡方統計量。"
 msgid ""
 "Unable to estimate the distribution parameters of group {group} using "
 "{method} method."
-msgstr ""
+msgstr "無法使用 {method} 方法估計組 {group} 的分配參數。"
 
 #: R/qqplot.b.R
 msgid "Unable to estimate the distribution parameters using {method} method."
@@ -6313,7 +6356,7 @@ msgstr "值"
 
 #: R/qqplot.b.R
 msgid "Values standardized within each group"
-msgstr ""
+msgstr "數值在每組內標準化"
 
 #: areachart/options/var.title
 #: areachart/ui/mode/oneVariable[0][0][1].label
