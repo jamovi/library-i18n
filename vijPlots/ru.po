@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-11-19 11:51+0000\n"
+"PO-Revision-Date: 2026-12-20 10:51+0000\n"
 "Last-Translator: Yuri Smolyakov <smoyur@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jamovi/module-"
 "vijplots/ru/>\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: R/utilsData.R
 msgid "\"{var}\" is a reserved name. Please rename this variable."
@@ -309,6 +309,62 @@ msgid ""
 "parameters estimated within each group; parameter values entered by the user "
 "are common to all groups.</p>"
 msgstr ""
+"<p>Точки, опорные линии и доверительные интервалы рассчитываются с помощью "
+"методов <a href = \"https://CRAN.R-project.org/package=qqplotr\" "
+"target=\"_blank\">qqplotr R пакета</a> Александра Алмейды, Адама Лоя и Хайке "
+"Хофманна, полосы ELL с помощью <a href = \"https://CRAN.R-project.org/"
+"package=qqconf\" target=\"_blank\">пакет qqconf R</a>. Подробную информацию "
+"можно найти в документации этих пакетов на сайте CRAN.</p>\n"
+"<p><strong>Опорная линия:</strong> рисует либо <em>линию идентификации</em> "
+"(y = x), либо часто используемую <em>линию Q-Q</em>, которая пересекает два "
+"квантиля данных (Q<sub>0,25</sub> и Q<sub>0,75</sub>). График P-P "
+"поддерживает только идентификационную линию.</p>\n"
+"<p><strong>Доверительная полоса</strong>. Рисует доверительную полосу вокруг "
+"опорной линии. Для расчета доверительного интервала доступно несколько "
+"методов:</p>\n"
+"<ул>\n"
+"<li><strong><em>Поточечно</em></strong> создает поточечные доверительные "
+"интервалы на основе нормальных доверительных интервалов;</li>\n"
+"<li><strong><em>Bootstrap</em></strong> создает точечные доверительные "
+"интервалы на основе параметрической начальной загрузки;</li>\n"
+"<li><strong><em>Полоса Колмогорова-Смирнова</em></strong> основана на "
+"критерии Колмогорова-Смирнова;</li>\n"
+"<li><strong><em>Чувствительность к хвосту</em></strong> создает "
+"доверительные интервалы, чувствительные к хвосту, но действует только для "
+"обычных графиков Q-Q;</li>\n"
+"<li><strong><em>Равные локальные уровни (ELL)</em></strong> создает "
+"одновременные полосы, используя равные локальные уровни.</li>\n"
+"</ul>\n"
+"<p>Диаграммы P-P поддерживают только методы «ELL» и «Bootstrap».</p>\n"
+"<p><strong>График с устранением тренда:</strong> Объекты <em>удалены</em> в "
+"соответствии с опорной линией. Эта процедура может помочь уменьшить "
+"визуальное искажение, вызванное ортогональными расстояниями от точек до "
+"опорной линии.</p>\n"
+"<p><strong>Значения параметров:</strong> Параметры распределения можно "
+"оценить на основе данных, используя:</p>\n"
+"<ул>\n"
+"<li><strong>Метод максимального правдоподобия</strong> (с использованием "
+"пакета MASS; минимум и максимум для «равномерного»): он должен работать со "
+"всеми распределениями, кроме «t»;</li>\n"
+"<li><strong>Метод моментов</strong> для моментных параметров: он должен "
+"работать с «нормальным», «логарифмически нормальным», «бета», «"
+"экспоненциальным», «гамма», «логистическим» и «равномерным» "
+"распределениями;</li>\n"
+"</ul>\n"
+"<p>или введено пользователем:</p>\n"
+"<ул>\n"
+"<li><strong>Параметр 1:</strong> среднее значение (нормальное), среднее "
+"логарифмическое (логарифмическое нормальное), форма 1 (бета), местоположение "
+"(Коши, логистика), df (хи-квадрат, студент), df1 (F), скорость "
+"(экспоненциальная), форма (гамма, Вейбулла) и минимальная (равномерная);</li>"
+"\n"
+"<li><strong>Параметр 2:</strong> sd (нормальный), sdlog (логарифмически "
+"нормальный), shape2 (бета), масштаб (Коши, логистический), df2 (F), скорость "
+"(гамма), масштаб (Weibull) и максимум (равномерный).</li>\n"
+"</ul>\n"
+"<p><strong>Группирующая переменная:</strong> Данные стандартизируются, а "
+"параметры оцениваются внутри каждой группы; значения параметров, введенные "
+"пользователем, являются общими для всех групп.</p>"
 
 #: R/corresp.b.R
 msgid ""
@@ -830,7 +886,7 @@ msgstr "Восходящий"
 
 #: R/qqplot.b.R
 msgid "At least two observations are required in group {group}."
-msgstr ""
+msgstr "В группе {group} требуется не менее двух наблюдений."
 
 #: R/qqplot.b.R
 msgid "At least two observations are required."
@@ -1734,7 +1790,7 @@ msgstr "Столбцы (группы)"
 #: piechart/options/lump.title
 #: piechart/ui[4][0][0][0].label
 msgid "Combine Categories"
-msgstr ""
+msgstr "Объединить категории"
 
 #: likertplot/ui[3].label
 #: likertplot/results/comp.title
@@ -1970,7 +2026,7 @@ msgstr "Темно-серый"
 #: barplot/options/lumpColor/darkgray.title
 #: piechart/options/lumpColor/darkgray.title
 msgid "Dark gray"
-msgstr ""
+msgstr "Темно-серый"
 
 #: histogram/options/dashedDensity.title
 msgid "Dashed line"
@@ -2457,7 +2513,7 @@ msgstr "Форма биграфика"
 #: qqplot/options/facetFreeScales.title
 #: scatterplot/options/facetFreeScales.title
 msgid "Free scales"
-msgstr ""
+msgstr "Бесплатные весы"
 
 #: package/analyses/mrfrequencies.title
 #: package/analyses/mrfrequencies.menuTitle
@@ -3517,7 +3573,7 @@ msgstr "Светло-серый"
 #: barplot/options/lumpColor/lightgray.title
 #: piechart/options/lumpColor/lightgray.title
 msgid "Light gray"
-msgstr ""
+msgstr "Светло-серый"
 
 #: histogram/options/fillColor/#CCEBC5.title
 #: lollipop/options/dotColor/#CCEBC5.title
@@ -4247,7 +4303,7 @@ msgstr "Компенсировать"
 
 #: qqplot/options/plotPerGroup.title
 msgid "One plot per group"
-msgstr ""
+msgstr "Один участок на группу"
 
 #: areachart/options/mode/oneVariable.title
 msgid "One variable"
@@ -4367,12 +4423,12 @@ msgstr "Исходные собственные значения"
 #: R/barplot.b.R
 #: R/piechart.b.R
 msgid "Other"
-msgstr ""
+msgstr "Другой"
 
 #: barplot/ui[4][0][1][0].label
 #: piechart/ui[4][0][1][0].label
 msgid "Other Category"
-msgstr ""
+msgstr "Другая категория"
 
 #: areachart/ui[1][0][1].label
 msgid "Other Options"
@@ -4498,7 +4554,7 @@ msgstr "Значения параметров"
 
 #: barplot/options/pareto.title
 msgid "Pareto curve"
-msgstr ""
+msgstr "Кривая Парето"
 
 #: principal/options/rotation/parsimax.title
 msgid "Parsimax"
@@ -4810,7 +4866,7 @@ msgstr "Главная нормализация"
 #: barplot/options/lump/prop.title
 #: piechart/options/lump/prop.title
 msgid "Proportion less than"
-msgstr ""
+msgstr "Доля менее"
 
 #: multcorresp/options/propPoint.title
 msgid "Proportional point size"
@@ -5601,7 +5657,7 @@ msgstr "Размеры и цвета"
 #: barplot/ui[4].label
 #: piechart/ui[4].label
 msgid "Small Categories"
-msgstr ""
+msgstr "Маленькие категории"
 
 #: scatterplot/options/lineMethod/loess.title
 msgid "Smooth"
@@ -5899,6 +5955,8 @@ msgstr "Чувствительный к хвосту (нормальный)"
 #: R/qqplot.b.R
 msgid "Tail-sensitive confidence bands are only valid for the Normal distribution."
 msgstr ""
+"Доверительные интервалы, чувствительные к хвосту, действительны только для "
+"нормального распределения."
 
 #: likertplot/ui[3][0][0][0].label
 msgid "Tests"
@@ -5964,7 +6022,7 @@ msgstr ""
 
 #: R/qqplot.b.R
 msgid "The variance of the variable is equal to zero in group {group}."
-msgstr ""
+msgstr "Дисперсия переменной равна нулю в группе {group}."
 
 #: R/qqplot.b.R
 msgid "The variance of the variable is equal to zero."
@@ -6309,6 +6367,7 @@ msgid ""
 "Unable to estimate the distribution parameters of group {group} using "
 "{method} method."
 msgstr ""
+"Невозможно оценить параметры распределения группы {group} методом {method}."
 
 #: R/qqplot.b.R
 msgid "Unable to estimate the distribution parameters using {method} method."
@@ -6380,7 +6439,7 @@ msgstr "Значения"
 
 #: R/qqplot.b.R
 msgid "Values standardized within each group"
-msgstr ""
+msgstr "Значения, стандартизированные внутри каждой группы"
 
 #: areachart/options/var.title
 #: areachart/ui/mode/oneVariable[0][0][1].label
